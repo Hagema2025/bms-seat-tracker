@@ -919,11 +919,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-11-28 02:11:09 PM",
-                "last": "2026-11-28 10:55:55 PM",
-                "count": 106
+                "last": "2026-11-28 11:01:23 PM",
+                "count": 107
             }
         ],
-        "fail_total": 2683
+        "fail_total": 2684
     },
     "INTO_93296_1348": {
         "serverfailed": true,
@@ -1280,11 +1280,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-11-28 03:11:20 AM",
-                "last": "2026-11-28 10:56:03 PM",
-                "count": 238
+                "last": "2026-11-28 11:01:31 PM",
+                "count": 239
             }
         ],
-        "fail_total": 2425
+        "fail_total": 2426
     },
     "INTO_93232_1428": {
         "open_cats": [
@@ -1382,10 +1382,10 @@
             }
         },
         "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     56 free \u00b7 81 booked \u00b7 since 28 Nov 12:41 AM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     2 free \u00b7 14 booked \u00b7 since 28 Nov 12:41 AM",
-        "last_checked_ist": "2026-11-28 10:55:47 PM",
+        "last_checked_ist": "2026-11-28 11:01:15 PM",
         "known_seats": [
-            "K-11",
-            "K-12"
+            "K-12",
+            "K-11"
         ],
         "all_matches": [
             "Row K: 11, 12"
