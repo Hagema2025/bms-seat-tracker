@@ -919,11 +919,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-11-28 02:11:09 PM",
-                "last": "2026-11-28 11:15:59 PM",
-                "count": 110
+                "last": "2026-11-28 11:21:07 PM",
+                "count": 111
             }
         ],
-        "fail_total": 2687
+        "fail_total": 2688
     },
     "INTO_93296_1348": {
         "serverfailed": true,
@@ -1280,11 +1280,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-11-28 03:11:20 AM",
-                "last": "2026-11-28 11:16:09 PM",
-                "count": 242
+                "last": "2026-11-28 11:21:14 PM",
+                "count": 243
             }
         ],
-        "fail_total": 2429
+        "fail_total": 2430
     },
     "INTO_93232_1428": {
         "open_cats": [
@@ -1381,8 +1381,8 @@
                 "at": "28 Nov 12:41 AM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     50 free \u00b7 87 booked \u00b7 since 28 Nov 12:41 AM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     2 free \u00b7 14 booked \u00b7 since 28 Nov 12:41 AM",
-        "last_checked_ist": "2026-11-28 11:15:53 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     54 free \u00b7 83 booked \u00b7 since 28 Nov 12:41 AM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     2 free \u00b7 14 booked \u00b7 since 28 Nov 12:41 AM",
+        "last_checked_ist": "2026-11-28 11:21:00 PM",
         "known_seats": [
             "K-12",
             "K-11"
