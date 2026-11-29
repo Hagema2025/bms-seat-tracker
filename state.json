@@ -919,11 +919,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-11-28 02:11:09 PM",
-                "last": "2026-11-29 12:25:56 PM",
-                "count": 268
+                "last": "2026-11-29 12:31:42 PM",
+                "count": 269
             }
         ],
-        "fail_total": 2845
+        "fail_total": 2846
     },
     "INTO_93296_1348": {
         "serverfailed": true,
@@ -1292,11 +1292,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-11-29 03:11:08 AM",
-                "last": "2026-11-29 12:26:05 PM",
-                "count": 112
+                "last": "2026-11-29 12:31:49 PM",
+                "count": 113
             }
         ],
-        "fail_total": 2587
+        "fail_total": 2588
     },
     "INTO_93232_1428": {
         "open_cats": [
