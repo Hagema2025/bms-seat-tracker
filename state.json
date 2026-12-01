@@ -933,9 +933,15 @@
                 "first": "2026-12-01 05:55:58 AM",
                 "last": "2026-12-01 10:16:04 PM",
                 "count": 197
+            },
+            {
+                "reason": "Upstream Gateway Error (HTTP 503)",
+                "first": "2026-12-01 10:21:17 PM",
+                "last": "2026-12-01 10:21:17 PM",
+                "count": 1
             }
         ],
-        "fail_total": 3539
+        "fail_total": 3540
     },
     "INTO_93296_1348": {
         "serverfailed": true,
@@ -1328,11 +1334,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-01 03:11:28 AM",
-                "last": "2026-12-01 10:16:13 PM",
-                "count": 230
+                "last": "2026-12-01 10:21:32 PM",
+                "count": 231
             }
         ],
-        "fail_total": 3281
+        "fail_total": 3282
     },
     "INTO_93232_1428": {
         "open_cats": [
