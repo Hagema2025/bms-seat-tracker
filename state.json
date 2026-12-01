@@ -943,11 +943,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-01 10:25:59 PM",
-                "last": "2026-12-02 02:55:56 AM",
-                "count": 55
+                "last": "2026-12-02 03:01:24 AM",
+                "count": 56
             }
         ],
-        "fail_total": 3595
+        "fail_total": 3596
     },
     "INTO_93296_1348": {
         "serverfailed": true,
@@ -1354,9 +1354,15 @@
                 "first": "2026-12-02 02:06:00 AM",
                 "last": "2026-12-02 02:56:04 AM",
                 "count": 11
+            },
+            {
+                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
+                "first": "2026-12-02 03:02:15 AM",
+                "last": "2026-12-02 03:02:15 AM",
+                "count": 1
             }
         ],
-        "fail_total": 3337
+        "fail_total": 3338
     },
     "INTO_93232_1428": {
         "open_cats": [
