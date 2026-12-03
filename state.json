@@ -649,6 +649,19 @@
         "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     289 free \u00b7 168 booked \u00b7 since 03 Dec 03:56 PM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     0 free \u00b7 60 booked \u00b7 since 03 Dec 03:56 PM",
         "last_checked_ist": "2026-12-04 02:55:48 AM",
         "known_seats": [],
-        "all_matches": []
+        "all_matches": [],
+        "serverfailed": true,
+        "first_failed_time": "03:02:10 AM",
+        "first_failed_full": "2026-12-04 03:02:10 AM",
+        "first_failed_ts": 1796333530.3083446,
+        "fail_log": [
+            {
+                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
+                "first": "2026-12-04 03:02:10 AM",
+                "last": "2026-12-04 03:02:10 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     }
 }
