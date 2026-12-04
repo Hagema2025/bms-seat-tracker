@@ -43,42 +43,38 @@ def main():
     if not isinstance(registry, dict):
         registry = {}
     shows = registry.setdefault("shows", {})
-    removed_shows = registry.setdefault("removed", {})
     if not isinstance(shows, dict):
         shows = registry["shows"] = {}
-    if not isinstance(removed_shows, dict):
-        removed_shows = registry["removed"] = {}
+    # Migrate older registry files to the active-shows-only format.
+    registry_updated = registry.pop("removed", None) is not None
 
     # Copy source configuration into the tracker-owned registry. The other
     # bot owns shows.json; this application never writes to that file.
-    registry_updated = False
     for uid, source_show in source_shows.items():
         if not isinstance(source_show, dict):
             continue
         if _show_expired(source_show, ist_now):
             previous = shows.pop(uid, None)
-            removal_record = {
-                "session_id": source_show.get("session_id"),
-                "date": source_show.get("date"),
-                "venue_code": source_show.get("venue_code"),
-                "message_thread_id": source_show.get("message_thread_id"),
-            }
-            old_removal_record = removed_shows.get(uid)
-            removed_shows[uid] = removal_record
             state_key = _show_state_key(source_show)
             if state.pop(state_key, None) is not None:
                 state_updated = True
-            if previous is not None or old_removal_record != removal_record:
+            if previous is not None:
                 registry_updated = True
             print(f"⏰ Source show '{source_show.get('name', 'Unknown')}' is past its tracking window; skipped.")
             continue
-        if uid in removed_shows:
-            removed = removed_shows[uid]
-            old_identity = (removed.get("session_id"), removed.get("date")) if isinstance(removed, dict) else None
-            new_identity = (source_show.get("session_id"), source_show.get("date"))
-            if old_identity == new_identity:
-                continue
-            removed_shows.pop(uid, None)
+        closed_at = source_show.get("closed_at", 0)
+        if source_show.get("status") == "closed" and closed_at:
+            try:
+                if current_time - float(closed_at) > (14 * 86400):
+                    previous = shows.pop(uid, None)
+                    removed_state = state.pop(_show_state_key(source_show), None)
+                    if removed_state is not None:
+                        state_updated = True
+                    if previous is not None:
+                        registry_updated = True
+                    continue
+            except (TypeError, ValueError):
+                pass
         if shows.get(uid) != source_show:
             shows[uid] = dict(source_show)
             registry_updated = True
@@ -120,12 +116,6 @@ def main():
                     del state[exact_state_key]
                     state_updated = True
                 del shows[uid]
-                removed_shows[uid] = {
-                    "session_id": s_id,
-                    "date": show.get("date"),
-                    "venue_code": v_code,
-                    "message_thread_id": thread_id,
-                }
                 registry_updated = True
                 print(f"🗑️ Retention boundary elapsed. Purged historical artifact for '{s_name}'.")
             continue
@@ -149,15 +139,9 @@ def main():
                         if state_key not in state: state[state_key] = {}
                         state[state_key]["expired_notified"] = True
                         state_updated = True
-                    # Remove this show from the tracker-owned active list and
-                    # remember it so the source bot's copy is not re-imported.
+                    # Remove expired shows; the source date/time check prevents
+                    # this same show from being imported again.
                     shows.pop(uid, None)
-                    removed_shows[uid] = {
-                        "session_id": s_id,
-                        "date": date_str,
-                        "venue_code": v_code,
-                        "message_thread_id": thread_id,
-                    }
                     if state.pop(state_key, None) is not None:
                         state_updated = True
                     registry_updated = True

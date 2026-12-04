@@ -13,7 +13,7 @@ A small BookMyShow seat monitor. The scraper checks configured shows, matches av
 - `seat_tracker/runner.py` — coordinates one scraper cycle across configured shows.
 - `seat_tracker/__main__.py` — validates required settings and starts the tracker.
 - `shows.json` — read-only show source maintained by the companion bot.
-- `seat_tracker_shows.json` — seat tracker’s own active show list and removed-show records; new source shows are copied here automatically.
+- `seat_tracker_shows.json` — seat tracker’s own active show list; new source shows are copied here automatically.
 - `state.json` — saved seat snapshots and outage history.
 
 ## Run
@@ -34,4 +34,4 @@ The GitHub Actions workflow runs one polling cycle when manually dispatched or t
 
 Checkout is off by default for every show. Set `"autobook": true` on a show in the source `shows.json` to opt it in. `payment_mode` defaults to `"upi"`; that path may reserve seats and sends a UPI link, but does not submit payment. `"wallet"` currently stops safely because it requires a logged-in BMS account session. GitHub Actions skips checkout because BookMyShow blocks the hosted runner network. The active UPI path uses Python HTTP requests; Puppeteer is retained as a legacy token helper. To re-arm a show after an attempt, set `autobook` to `false`, run once, then set it back to `true`.
 
-The tracker copies source shows into `seat_tracker_shows.json` and never writes to `shows.json`. It checks each show’s date and time before importing it. Shows are removed from the active tracker list 30 minutes after their scheduled start, and their matching entry is removed from `state.json`; a removed-show record prevents the same source entry from being re-added. If the source uses the same key for a different session/date, that new show is imported.
+The tracker copies source shows into `seat_tracker_shows.json` and never writes to `shows.json`. It checks each show’s date and time before importing it. Shows are removed from the active tracker list 30 minutes after their scheduled start, and their matching entry is removed from `state.json`. Expired source entries are skipped on every run, so no separate removed-show list is needed.
