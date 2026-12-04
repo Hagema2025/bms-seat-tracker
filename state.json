@@ -699,7 +699,8 @@
                     "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-04 03:02:10 AM -> 2026-12-04 03:06:38 AM | x2"
                 ]
             }
-        ]
+        ],
+        "expired_notified": true
     },
     "INTO_93857_1469": {
         "open_cats": [
@@ -717,7 +718,7 @@
             }
         },
         "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     80 free \u00b7 57 booked \u00b7 since 04 Dec 03:01 PM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     0 free \u00b7 16 booked \u00b7 since 04 Dec 03:01 PM",
-        "last_checked_ist": "2026-12-04 04:40:55 PM",
+        "last_checked_ist": "2026-12-04 04:45:59 PM",
         "known_seats": [],
         "all_matches": []
     },
@@ -737,7 +738,7 @@
             }
         },
         "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     99 free \u00b7 38 booked \u00b7 since 04 Dec 03:01 PM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     0 free \u00b7 16 booked \u00b7 since 04 Dec 03:01 PM",
-        "last_checked_ist": "2026-12-04 04:40:55 PM",
+        "last_checked_ist": "2026-12-04 04:45:59 PM",
         "known_seats": [],
         "all_matches": []
     }
