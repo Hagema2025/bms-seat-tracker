@@ -1,0 +1,92 @@
+{
+    "shows": {
+        "20261204145746": {
+            "event_code": "ET00122526",
+            "venue_code": "INTO",
+            "theatre": "INOX: The Marina Mall, OMR",
+            "session_id": "93857",
+            "date": "20261205",
+            "url": "https://in.bookmyshow.com/movies/chen/seat-layout/ET00122526/INTO/93857/20261205",
+            "name": "Dune 1 60rs",
+            "show_time": "4:05 PM",
+            "seat_count": 2,
+            "require_adjacent": true,
+            "pending_rows": [],
+            "row_preferences": {
+                "J": [
+                    "4",
+                    "5",
+                    "6"
+                ],
+                "K": []
+            },
+            "message_thread_id": 1469,
+            "summary_msg_id": 1471,
+            "status_msg_id": 1472,
+            "category_msg_id": 1473
+        },
+        "20261204150037": {
+            "event_code": "ET00331567",
+            "venue_code": "INTO",
+            "theatre": "INOX: The Marina Mall, OMR",
+            "session_id": "93859",
+            "date": "20261205",
+            "url": "https://in.bookmyshow.com/movies/chen/seat-layout/ET00331567/INTO/93859/20261205",
+            "name": "Dune 2 60rs",
+            "show_time": "10:40 PM",
+            "seat_count": 2,
+            "require_adjacent": true,
+            "pending_rows": [],
+            "row_preferences": {
+                "J": [
+                    "4",
+                    "5",
+                    "6"
+                ],
+                "K": []
+            },
+            "message_thread_id": 1477,
+            "summary_msg_id": 1479,
+            "status_msg_id": 1480,
+            "category_msg_id": 1481
+        }
+    },
+    "removed": {
+        "20261111012452": {
+            "session_id": "92880",
+            "date": "20261113",
+            "venue_code": "INTO",
+            "message_thread_id": 1259
+        },
+        "20261111170234": {
+            "session_id": "92904",
+            "date": "20261114",
+            "venue_code": "INTO",
+            "message_thread_id": 1284
+        },
+        "20261111170436": {
+            "session_id": "92906",
+            "date": "20261114",
+            "venue_code": "INTO",
+            "message_thread_id": 1292
+        },
+        "20261118123158": {
+            "session_id": "93228",
+            "date": "20261121",
+            "venue_code": "INTO",
+            "message_thread_id": 1329
+        },
+        "20261128003604": {
+            "session_id": "93603",
+            "date": "20261128",
+            "venue_code": "INTO",
+            "message_thread_id": 1438
+        },
+        "20261203155425": {
+            "session_id": "93773",
+            "date": "20261204",
+            "venue_code": "INTO",
+            "message_thread_id": 1449
+        }
+    }
+}
