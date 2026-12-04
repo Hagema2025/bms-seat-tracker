@@ -103,12 +103,13 @@ jobs:
           # BMS_ID: ${{ vars.BMS_ID }}
           # BMS_EMAIL: ${{ vars.BMS_EMAIL }}
           # BMS_MOBILE: ${{ vars.BMS_MOBILE }}
-        run: python -u seat_scraper.py
+        run: python -u -m seat_tracker
 
       - name: Commit and push state.json
         if: always()
         run: |
           git add state.json
+          if [ -f seat_tracker_shows.json ]; then git add seat_tracker_shows.json; fi
           if git diff --cached --quiet; then
             echo "No state changes."
             exit 0

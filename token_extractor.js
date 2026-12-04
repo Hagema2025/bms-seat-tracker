@@ -1,5 +1,7 @@
 const puppeteer = require('puppeteer-extra');
 const StealthPlugin = require('puppeteer-extra-plugin-stealth');
+const fs = require('fs');
+const path = require('path');
 puppeteer.use(StealthPlugin());
 
 const args = process.argv.slice(2);
@@ -9,15 +11,32 @@ const sessionId = args[2];
 const dateStr = args[3];
 
 (async () => {
-    // Launch stealth browser
-    const browser = await puppeteer.launch({
-        headless: 'new', // Use the new headless mode
+    // Prefer an explicitly configured or system-installed Chrome. This also
+    // avoids depending on Puppeteer's separate browser download/cache.
+    const chromeCandidates = [
+        process.env.PUPPETEER_EXECUTABLE_PATH,
+        process.env.LOCALAPPDATA && path.join(process.env.LOCALAPPDATA, 'Google', 'Chrome', 'Application', 'chrome.exe'),
+        process.env.ProgramFiles && path.join(process.env.ProgramFiles, 'Google', 'Chrome', 'Application', 'chrome.exe'),
+        process.env['ProgramFiles(x86)'] && path.join(process.env['ProgramFiles(x86)'], 'Google', 'Chrome', 'Application', 'chrome.exe'),
+        process.env.ProgramFiles && path.join(process.env.ProgramFiles, 'Microsoft', 'Edge', 'Application', 'msedge.exe'),
+        process.env['ProgramFiles(x86)'] && path.join(process.env['ProgramFiles(x86)'], 'Microsoft', 'Edge', 'Application', 'msedge.exe'),
+    ].filter(Boolean);
+    const systemBrowser = chromeCandidates.find(candidate => fs.existsSync(candidate));
+    const launchOptions = {
+        headless: 'new',
         args: [
-            '--no-sandbox', 
+            '--no-sandbox',
             '--disable-setuid-sandbox',
             '--disable-blink-features=AutomationControlled'
         ]
-    });
+    };
+    if (systemBrowser) {
+        launchOptions.executablePath = systemBrowser;
+        console.error(`Using installed browser: ${systemBrowser}`);
+    }
+
+    // Launch stealth browser
+    const browser = await puppeteer.launch(launchOptions);
 try {
         const page = await browser.newPage();
         
@@ -26,15 +45,15 @@ try {
 
         // Establish Chennai region context
         await page.goto('https://in.bookmyshow.com/explore/home/chennai', { 
-            waitUntil: 'networkidle2', 
-            timeout: 30000 
+            waitUntil: 'domcontentloaded',
+            timeout: 60000
         });
 
         // Navigate to the specific layout
         const layoutUrl = `https://in.bookmyshow.com/movies/chen/seat-layout/${eventCode}/${venueCode}/${sessionId}/${dateStr}`;
         await page.goto(layoutUrl, { 
-            waitUntil: 'networkidle2', 
-            timeout: 30000 
+            waitUntil: 'domcontentloaded',
+            timeout: 60000
         });
 
         // 2. CRITICAL: Wait 8 seconds for Cloudflare Turnstile to finish and set cookies
@@ -55,7 +74,7 @@ try {
         console.log(JSON.stringify(tokens));
 
     } catch (error) {
-        console.error(JSON.stringify({ error: error.message }));
+        console.log(JSON.stringify({ error: error.message }));
     } finally {
         await browser.close();
     }
