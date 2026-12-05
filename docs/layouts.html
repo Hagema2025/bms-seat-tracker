@@ -31,7 +31,7 @@
         </section>
         <section class="setup-card">
           <h2>Build from raw seat data</h2>
-          <div class="field"><label for="raw-data">BookMyShow structural layout string</label><textarea id="raw-data" placeholder="Paste the raw strData value here (the text before and after the || separator)"></textarea><p class="field-help">This is a local parser. It does not contact BookMyShow. It reads row labels, seat numbers, aisle gaps, and category codes from the pasted structure.</p></div>
+          <div class="field"><label for="raw-data">BookMyShow structural layout string</label><textarea id="raw-data" placeholder="Paste the raw strData value here (the text before and after the || separator)"></textarea><p class="field-help">From the project folder, run <code>python -m seat_tracker.layout_probe</code> and paste a BookMyShow seat-layout link. The helper saves the raw data and copies it to your clipboard. It only reads the layout; it does not reserve seats.</p></div>
           <div class="setup-actions" style="margin-top:10px"><button class="setup-button secondary" id="parse-raw" type="button">Parse raw layout</button><span class="setup-status" id="raw-status" aria-live="polite"></span></div>
         </section>
         <section class="setup-card">
