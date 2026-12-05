@@ -1,30 +1,5 @@
 {
     "shows": {
-        "20261204145746": {
-            "event_code": "ET00122526",
-            "venue_code": "INTO",
-            "theatre": "INOX: The Marina Mall, OMR",
-            "session_id": "93857",
-            "date": "20261205",
-            "url": "https://in.bookmyshow.com/movies/chen/seat-layout/ET00122526/INTO/93857/20261205",
-            "name": "Dune 1 60rs",
-            "show_time": "4:05 PM",
-            "seat_count": 2,
-            "require_adjacent": true,
-            "pending_rows": [],
-            "row_preferences": {
-                "J": [
-                    "4",
-                    "5",
-                    "6"
-                ],
-                "K": []
-            },
-            "message_thread_id": 1469,
-            "summary_msg_id": 1471,
-            "status_msg_id": 1472,
-            "category_msg_id": 1473
-        },
         "20261204150037": {
             "event_code": "ET00331567",
             "venue_code": "INTO",
