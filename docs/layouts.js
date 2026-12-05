@@ -312,12 +312,15 @@ function renderScreenPreview() {
   else stage.append(area);
   const label = screenConfig.label || "SCREEN";
   screen.textContent = label;
+  screen.append($("screen-resize-handle"));
   screen.className = `preview-screen ${["flat", "angled"].includes(screenConfig.style) ? screenConfig.style : "curved"}`;
   screen.style.width = `${screenConfig.width}%`;
   screen.style.height = `${screenConfig.height}px`;
   screen.style.left = `${screenConfig.x}%`;
   screen.style.top = `${screenConfig.y}px`;
-  area.style.height = `${Math.max(104, screenConfig.y + screenConfig.height + 48)}px`;
+  area.style.height = `${Math.max(60, screenConfig.y + screenConfig.height + (screenConfig.message ? 26 : 16))}px`;
+  area.style.marginBottom = screenConfig.position === "top" ? "8px" : "0";
+  area.style.marginTop = screenConfig.position === "bottom" ? "8px" : "0";
   const message = $("screen-preview-message");
   message.textContent = screenConfig.message || "";
   message.style.display = screenConfig.message ? "block" : "none";
@@ -325,6 +328,29 @@ function renderScreenPreview() {
   message.style.top = `${screenConfig.y + screenConfig.height + 5}px`;
   document.querySelectorAll("[data-screen-x]").forEach(button => button.classList.toggle("active", Math.abs(Number(button.dataset.screenX) - screenConfig.x) <= 2));
 }
+$("screen-resize-handle").addEventListener("pointerdown", event => {
+  event.preventDefault();
+  const handle = event.currentTarget;
+  const areaWidth = $("screen-area").getBoundingClientRect().width || 1;
+  const startX = event.clientX, startY = event.clientY;
+  const startWidth = screenConfig.width, startHeight = screenConfig.height;
+  handle.setPointerCapture(event.pointerId);
+  const move = pointerEvent => {
+    screenConfig.width = Math.max(20, Math.min(100, startWidth + (pointerEvent.clientX - startX) / areaWidth * 100));
+    screenConfig.height = Math.max(8, Math.min(160, startHeight + pointerEvent.clientY - startY));
+    $("screen-width").value = Math.round(screenConfig.width);
+    $("screen-height").value = Math.round(screenConfig.height);
+    renderScreenPreview();
+  };
+  const stop = () => {
+    handle.removeEventListener("pointermove", move);
+    handle.removeEventListener("pointerup", stop);
+    handle.removeEventListener("pointercancel", stop);
+  };
+  handle.addEventListener("pointermove", move);
+  handle.addEventListener("pointerup", stop, { once: true });
+  handle.addEventListener("pointercancel", stop, { once: true });
+});
 function selectedVenue() { return $("venue-code").value.trim().toUpperCase(); }
 function refreshSavedScreens(selected = "") {
   const venue = selectedVenue();

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="setup.css">
+  <link rel="stylesheet" href="setup.css?v=20261205-3">
 </head>
 <body>
   <div class="setup-shell">
@@ -69,7 +69,7 @@
         </section>
         <section class="setup-card">
           <h2>Seat map preview</h2><div class="mini-metrics"><span id="layout-summary">0 rows · 0 seats</span><span>·</span><span>Order shown is front to back</span></div>
-          <div class="preview-wrap" style="margin-top:12px"><div class="preview-stage"><div class="preview-screen-area" id="screen-area"><div class="preview-screen curved" id="screen-preview">SCREEN</div><div class="preview-screen-message" id="screen-preview-message"></div></div><div id="seat-preview"></div></div></div>
+          <div class="preview-wrap" style="margin-top:12px"><div class="preview-stage"><div class="preview-screen-area" id="screen-area"><div class="preview-screen curved" id="screen-preview">SCREEN<span class="screen-resize-handle" id="screen-resize-handle" role="slider" aria-label="Drag to resize screen"></span></div><div class="preview-screen-message" id="screen-preview-message"></div></div><div id="seat-preview"></div></div></div>
         </section>
         <section class="setup-card">
           <h2>Keep this layout</h2><p class="setup-help">Layouts are saved on this device under a venue code and screen name. Export each screen as its own JSON file, plus the venue index. The future backend can write these files into <code>docs/layouts/&lt;VENUE_CODE&gt;/</code>.</p>
@@ -83,6 +83,6 @@
     </div>
     <footer class="setup-footer">GOTHAM SEAT WATCH · THEATRE LAYOUT LIBRARY</footer>
   </div>
-  <script src="layouts.js?v=20261205-2"></script>
+  <script src="layouts.js?v=20261205-4"></script>
 </body>
 </html>
