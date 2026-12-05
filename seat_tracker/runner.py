@@ -11,7 +11,7 @@ from .notifications import (send_ntfy_push, send_telegram_alert, edit_telegram_m
                             send_expired_alert_with_button)
 from .reporting import (now_ist_str, record_failure, build_status_card, fmt_dur, FULL_FMT)
 from .seats import (fetch_seat_layout, auto_hidden_cats, build_category_card, category_stats,
-                    parse_layout, find_matching_seats, count_seats, _unknown_codes)
+                    parse_layout, find_matching_seats, count_seats, build_seat_map, _unknown_codes)
 
 def _show_state_key(show):
     thread_id = show.get("message_thread_id")
@@ -217,6 +217,8 @@ def main():
 
         print(f"   -> 🏷️ Auto-hidden: {sorted(excl)}  stats: {category_stats(str_data)}")
         current_avail = parse_layout(str_data, excl)
+        state[state_key]["seat_map"] = build_seat_map(str_data, excl)
+        state[state_key]["seat_map_checked_ist"] = ist_now.strftime("%Y-%m-%d %I:%M:%S %p")
         unknown_codes_now = sorted(_unknown_codes)
         current_valid_seats = set()
         row_prefs = show.get("row_preferences", {})

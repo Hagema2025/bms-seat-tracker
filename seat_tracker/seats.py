@@ -188,6 +188,49 @@ def parse_layout(str_data, exclude_cats=()):
 
     return available_seats_by_row
 
+def build_seat_map(str_data, exclude_cats=()):
+    """Return a compact row/seat snapshot for the read-only dashboard."""
+    if not str_data:
+        return []
+    parts = str_data.split("||")
+    rows_data = parts[1] if len(parts) > 1 else parts[0]
+    excluded = set(exclude_cats)
+    result = []
+
+    for row_str in rows_data.split("|"):
+        if not row_str or ":" not in row_str:
+            continue
+        elements = row_str.split(":")
+        if len(elements) < 3:
+            continue
+        row = elements[1]
+        seats = []
+        by_number = {}
+        for idx, slot in enumerate(elements[2:]):
+            number = slot_number(slot)
+            if number is None or number == "0" or slot[1] == SPACE_CODE:
+                seats.append({"idx": idx, "status": "space"})
+                continue
+            category, code = slot[0], slot[1]
+            status = "hidden" if category in excluded else (
+                "booked" if code == "2" else "available"
+            )
+            if number in by_number:
+                previous = by_number[number]
+                # Split/couple slots are one seat; mark it unavailable if
+                # either half is booked, matching the scraper's seat count.
+                if status == "booked":
+                    previous["status"] = "booked"
+                previous["idxs"].append(idx)
+            else:
+                seat = {"num": number, "idx": idx, "idxs": [idx],
+                        "category": category, "status": status}
+                by_number[number] = seat
+                seats.append(seat)
+        if seats:
+            result.append({"row": row, "width": len(elements) - 2, "seats": seats})
+    return result
+
 def find_matching_seats(available_by_row, show_reqs):
     seat_count = show_reqs.get("seat_count", 1)
     req_adj = show_reqs.get("require_adjacent", False)
