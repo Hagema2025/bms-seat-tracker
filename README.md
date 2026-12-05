@@ -15,6 +15,7 @@ A small BookMyShow seat monitor. The scraper checks configured shows, matches av
 - `docs/index.html`, `docs/styles.css`, and `docs/app.js` — static Batman-inspired dashboard and 2D/3D seat map (the `ui` branch).
 - `docs/shows.html` and `docs/shows.js` — browser-only show configuration builder that imports/exports `shows.json` without writing to it.
 - `docs/layouts.html` and `docs/layouts.js` — reusable theatre/screen layout builder with manual rows and raw BookMyShow layout parsing.
+- `docs/layouts/` — static layout library convention, with one venue-code folder, `index.json`, and one JSON file per screen.
 - `shows.json` — read-only show source maintained by the companion bot.
 - `seat_tracker_shows.json` — seat tracker’s own active show list; new source shows are copied here automatically.
 - `state.json` — saved seat snapshots and outage history.
@@ -42,3 +43,5 @@ The tracker copies source shows into `seat_tracker_shows.json` and never writes 
 ## Website
 
 The static dashboard in `docs/` reads `seat_tracker_shows.json` and `state.json` from the repository's `main` branch. The Python scraper writes a per-seat snapshot into `state.json`; the page refreshes the JSON every minute and presents the same snapshot in 2D and perspective 3D views. The show builder at `docs/shows.html` and theatre layout builder at `docs/layouts.html` keep drafts in browser storage and offer JSON downloads. They do not write to repository files; a backend can be added later. No npm install or build step is needed. To publish it with GitHub Pages, select the `ui` branch and `/docs` as the Pages source. The repository's main-branch JSON files must be accessible to the browser for the dashboard data to load.
+
+The layout convention is `docs/layouts/<VENUE_CODE>/index.json` plus one `<screen-slug>.json` file per screen. The show setup page can read these published indexes and use a selected layout's row names when building preferred-seat settings.

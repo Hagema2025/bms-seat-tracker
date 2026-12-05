@@ -27,7 +27,7 @@
             <div class="field"><label for="screen-name">Screen / auditorium</label><input id="screen-name" maxlength="60" placeholder="Audi 1"></div>
             <div class="field"><label for="saved-layout">Saved screens for this venue</label><select id="saved-layout"><option value="">New screen layout</option></select></div>
           </div>
-          <div class="setup-actions" style="margin-top:12px"><button class="setup-button secondary" id="new-screen" type="button">＋ New screen</button><button class="setup-button secondary" id="import-layout" type="button">Import layout JSON</button><input id="layout-file" type="file" accept="application/json,.json" hidden></div>
+          <div class="setup-actions" style="margin-top:12px"><button class="setup-button secondary" id="load-venue" type="button">Load venue folder</button><button class="setup-button secondary" id="new-screen" type="button">＋ New screen</button><button class="setup-button secondary" id="import-layout" type="button">Import layout JSON</button><input id="layout-file" type="file" accept="application/json,.json" multiple hidden></div>
         </section>
         <section class="setup-card">
           <h2>Build from raw seat data</h2>
@@ -54,8 +54,8 @@
           <div class="preview-wrap" style="margin-top:12px"><div class="preview-stage"><div class="preview-screen" id="screen-preview">SCREEN</div><div id="seat-preview"></div></div></div>
         </section>
         <section class="setup-card">
-          <h2>Keep this layout</h2><p class="setup-help">Layouts are saved only in this browser for now. Export the venue JSON to back it up or use it later when the backend is added.</p>
-          <div class="setup-actions" style="margin-top:12px"><button class="setup-button" id="save-layout" type="button">Save on this device</button><button class="setup-button secondary" id="export-layout" type="button">Download venue JSON</button><button class="setup-button danger" id="delete-layout" type="button">Delete screen</button></div><p class="setup-status" id="layout-status" aria-live="polite"></p>
+          <h2>Keep this layout</h2><p class="setup-help">Layouts are saved on this device under a venue code and screen name. Export each screen as its own JSON file, plus the venue index. The future backend can write these files into <code>docs/layouts/&lt;VENUE_CODE&gt;/</code>.</p>
+          <div class="setup-actions" style="margin-top:12px"><button class="setup-button" id="save-layout" type="button">Save on this device</button><button class="setup-button secondary" id="export-screen" type="button">Download screen JSON</button><button class="setup-button secondary" id="export-index" type="button">Download index.json</button><button class="setup-button danger" id="delete-layout" type="button">Delete screen</button></div><p class="setup-status" id="layout-status" aria-live="polite"></p>
         </section>
       </main>
       <aside class="setup-aside">

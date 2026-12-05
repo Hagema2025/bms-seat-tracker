@@ -3,6 +3,8 @@ const THEATRE_LAYOUTS_KEY = "gotham.theatre-layouts.v1";
 const $ = id => document.getElementById(id);
 let configs = readStoredConfigs();
 let editingId = null;
+let layoutChoices = new Map();
+let layoutLoadSequence = 0;
 
 function readStoredConfigs() {
   try {
@@ -196,18 +198,45 @@ function readLayouts() {
   catch { return {}; }
 }
 
-function refreshLayouts() {
+async function refreshLayouts() {
   const venue = $("venue-code").value.trim().toUpperCase();
   const select = $("layout-choice");
   select.replaceChildren(new Option("No saved layout — enter preferred rows below", ""));
+  layoutChoices = new Map();
+  if (!venue) return;
+  const sequence = ++layoutLoadSequence;
+  const addChoice = (screen, value) => {
+    const key = `${venue}|${screen}`;
+    if (layoutChoices.has(key)) return;
+    layoutChoices.set(key, value);
+    select.add(new Option(`${venue} · ${screen}`, key));
+  };
   const collection = readLayouts()[venue]?.screens || {};
-  Object.keys(collection).sort().forEach(screen => select.add(new Option(`${venue} · ${screen}`, `${venue}|${screen}`)));
+  Object.entries(collection).sort(([a], [b]) => a.localeCompare(b)).forEach(([screen, layout]) => addChoice(screen, { venue, screen, layout }));
+  try {
+    const indexUrl = new URL(`layouts/${encodeURIComponent(venue)}/index.json`, window.location.href);
+    const response = await fetch(`${indexUrl}?v=${Date.now()}`, { cache: "no-store" });
+    if (!response.ok) return;
+    const index = await response.json();
+    if (sequence !== layoutLoadSequence || venue !== $("venue-code").value.trim().toUpperCase()) return;
+    (index.screens || []).forEach(entry => {
+      if (entry?.name && entry?.file) addChoice(entry.name, { venue, screen: entry.name, file: entry.file });
+    });
+  } catch { /* A missing venue index is normal until a layout is added. */ }
 }
 
-function insertLayoutRows() {
-  const [venue, screen] = $("layout-choice").value.split("|");
-  if (!venue || !screen) return setStatus("form-status", "Choose a saved layout first.", true);
-  const layout = readLayouts()[venue]?.screens?.[screen];
+async function insertLayoutRows() {
+  const choice = layoutChoices.get($("layout-choice").value);
+  if (!choice) return setStatus("form-status", "Choose a saved layout first.", true);
+  let layout = choice.layout;
+  if (!layout && choice.file) {
+    try {
+      const screenUrl = new URL(`layouts/${encodeURIComponent(choice.venue)}/${encodeURIComponent(choice.file)}`, window.location.href);
+      const response = await fetch(`${screenUrl}?v=${Date.now()}`, { cache: "no-store" });
+      if (!response.ok) throw new Error(`Could not load ${choice.file}.`);
+      layout = await response.json();
+    } catch (error) { return setStatus("form-status", error.message, true); }
+  }
   const rows = (layout?.rows || []).map(row => row.label || row.row).filter(Boolean);
   if (!rows.length) return setStatus("form-status", "That layout has no rows yet.", true);
   const current = new Map();
@@ -233,7 +262,7 @@ function downloadJson(name, value) {
 
 $("bms-url").addEventListener("change", syncLinkFields);
 $("bms-url").addEventListener("paste", () => setTimeout(syncLinkFields, 0));
-$("venue-code").addEventListener("input", refreshLayouts);
+$("venue-code").addEventListener("change", refreshLayouts);
 $("layout-choice").addEventListener("change", () => {
   const [venue, screen] = $("layout-choice").value.split("|");
   if (venue && screen) $("venue-code").value = venue;

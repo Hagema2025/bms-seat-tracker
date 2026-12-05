@@ -273,9 +273,58 @@ function selectScreen(name) {
   }
   renderPreview();
 }
-function makeVenueFile(venue) {
-  const current = theatres[venue] || { theatre: $("theatre-name").value.trim(), screens: {} };
-  return { venue_code: venue, theatre: current.theatre || $("theatre-name").value.trim(), screens: current.screens || {} };
+async function loadVenueFiles() {
+  const venue = selectedVenue();
+  if (!/^[A-Z0-9]{2,8}$/.test(venue)) return setStatus("layout-status", "Enter a venue code, such as INTO.", true);
+  const button = $("load-venue");
+  button.disabled = true;
+  try {
+    const indexUrl = new URL(`layouts/${encodeURIComponent(venue)}/index.json`, window.location.href);
+    const indexResponse = await fetch(`${indexUrl}?v=${Date.now()}`, { cache: "no-store" });
+    if (!indexResponse.ok) throw new Error(`No published layouts found for ${venue}.`);
+    const index = await indexResponse.json();
+    const loaded = await Promise.all((index.screens || []).map(async item => {
+      if (!item?.name || !item?.file) return null;
+      const fileUrl = new URL(`layouts/${encodeURIComponent(venue)}/${encodeURIComponent(item.file)}`, window.location.href);
+      const response = await fetch(`${fileUrl}?v=${Date.now()}`, { cache: "no-store" });
+      if (!response.ok) return null;
+      return [item.name, normalizeLayout(await response.json())];
+    }));
+    const screens = Object.fromEntries(loaded.filter(Boolean));
+    if (!Object.keys(screens).length) throw new Error(`The ${venue} index has no readable screen files yet.`);
+    theatres[venue] = { theatre: index.theatre || $("theatre-name").value.trim(), screens: { ...(theatres[venue]?.screens || {}), ...screens } };
+    localStorage.setItem(LAYOUTS_KEY, JSON.stringify(theatres));
+    $("theatre-name").value = theatres[venue].theatre;
+    renderVenueList();
+    refreshSavedScreens($("saved-layout").value);
+    setStatus("layout-status", `Loaded ${Object.keys(screens).length} published screen(s) for ${venue}.`);
+  } catch (error) { setStatus("layout-status", error.message, true); }
+  finally { button.disabled = false; }
+}
+function screenFileName(name) {
+  const slug = String(name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48);
+  return `${slug || "screen"}.json`;
+}
+function screenFiles(venue) {
+  const used = new Set();
+  return Object.fromEntries(Object.keys(theatres[venue]?.screens || {}).sort().map(name => {
+    const base = screenFileName(name).replace(/\.json$/, "");
+    let file = `${base}.json`, suffix = 2;
+    while (used.has(file.toLowerCase())) file = `${base}-${suffix++}.json`;
+    used.add(file.toLowerCase());
+    return [name, file];
+  }));
+}
+function makeScreenFile(venue, screen, layout) {
+  const theatre = theatres[venue]?.theatre || $("theatre-name").value.trim();
+  return { venue_code: venue, theatre, screen_name: screen, ...layout };
+}
+function makeIndexFile(venue) {
+  const current = theatres[venue];
+  if (!current) throw new Error("No saved screens for this venue.");
+  const files = screenFiles(venue);
+  const screens = Object.keys(files).map(name => ({ name, file: files[name] }));
+  return { venue_code: venue, theatre: current.theatre || "", screens };
 }
 function downloadJson(filename, value) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(value, null, 2)], { type: "application/json" }));
@@ -306,6 +355,7 @@ $("reverse-rows").addEventListener("click", () => { rows.reverse(); renderRows()
 $("clear-rows").addEventListener("click", () => { if (confirm("Clear every row from this layout?")) { rows = []; renderRows(); } });
 $("screen-name").addEventListener("input", renderPreview);
 $("venue-code").addEventListener("change", () => refreshSavedScreens());
+$("load-venue").addEventListener("click", loadVenueFiles);
 $("saved-layout").addEventListener("change", event => selectScreen(event.target.value));
 $("new-screen").addEventListener("click", () => { $("saved-layout").value = ""; $("screen-name").value = ""; categories = [{ code: "A", name: "Standard", color: PALETTE[0] }]; rows = []; renderCategories(); renderRows(); });
 $("parse-raw").addEventListener("click", () => {
@@ -328,13 +378,25 @@ $("save-layout").addEventListener("click", () => {
     setStatus("layout-status", `Saved ${venue} · ${screen} in this browser.`);
   } catch (error) { setStatus("layout-status", error.message, true); }
 });
-$("export-layout").addEventListener("click", () => {
+$("export-screen").addEventListener("click", () => {
   const venue = selectedVenue();
-  if (!theatres[venue] || !Object.keys(theatres[venue].screens || {}).length) return setStatus("layout-status", "Save at least one screen for this venue first.", true);
-  const file = makeVenueFile(venue);
-  const safeName = venue.replace(/[^A-Z0-9_-]/g, "_");
-  downloadJson(`${safeName}-layouts.json`, file);
-  setStatus("layout-status", `Downloaded ${safeName}-layouts.json.`);
+  const screen = $("saved-layout").value || $("screen-name").value.trim();
+  let built;
+  try { built = buildRows(); } catch (error) { return setStatus("layout-status", error.message, true); }
+  if (!/^[A-Z0-9]{2,8}$/.test(venue)) return setStatus("layout-status", "Enter the venue code first.", true);
+  if (!screen || !built.length) return setStatus("layout-status", "Enter a screen name and add at least one valid row.", true);
+  const layout = { categories: categories.map(category => ({ ...category })), rows: built.map(row => ({ label: row.label, category: row.category, spec: row.spec })) };
+  const filename = screenFiles(venue)[screen] || screenFileName(screen);
+  downloadJson(filename, makeScreenFile(venue, screen, layout));
+  setStatus("layout-status", `Downloaded ${filename}. Place it in docs/layouts/${venue}/.`);
+});
+$("export-index").addEventListener("click", () => {
+  const venue = selectedVenue();
+  try {
+    const index = makeIndexFile(venue);
+    downloadJson("index.json", index);
+    setStatus("layout-status", `Downloaded index.json for ${venue}. Place it in docs/layouts/${venue}/ after the screen files.`);
+  } catch (error) { setStatus("layout-status", error.message, true); }
 });
 $("delete-layout").addEventListener("click", () => {
   const venue = selectedVenue(), screen = $("saved-layout").value;
@@ -348,24 +410,41 @@ $("delete-layout").addEventListener("click", () => {
 });
 $("import-layout").addEventListener("click", () => $("layout-file").click());
 $("layout-file").addEventListener("change", async event => {
-  const file = event.target.files[0]; event.target.value = ""; if (!file) return;
+  const files = [...event.target.files]; event.target.value = ""; if (!files.length) return;
   try {
-    const data = JSON.parse(await file.text());
-    const venue = String(data.venue_code || file.name.match(/^([A-Za-z0-9]{2,8})/)?.[1] || selectedVenue()).toUpperCase();
-    if (!/^[A-Z0-9]{2,8}$/.test(venue)) throw new Error("The imported file needs a venue_code or a venue code at the start of its filename.");
-    let screenData = data.screens;
-    if (!screenData && Array.isArray(data.rows)) screenData = { [data.name || $("screen-name").value.trim() || "Audi 1"]: data };
-    if (!screenData || typeof screenData !== "object") throw new Error("No screen layouts were found in that file.");
-    const current = theatres[venue] || { theatre: data.theatre || "", screens: {} };
-    Object.entries(screenData).forEach(([name, layout]) => { current.screens[name] = normalizeLayout(layout); });
-    current.theatre = data.theatre || current.theatre;
-    theatres[venue] = current;
+    const contents = await Promise.all(files.map(async file => ({ file, data: JSON.parse(await file.text()) })));
+    const byFilename = new Map(contents.map(entry => [entry.file.name.toLowerCase(), entry.data]));
+    const referencedFiles = new Set(contents.flatMap(entry => Array.isArray(entry.data.screens) ? entry.data.screens.map(item => String(item.file || "").toLowerCase()) : []));
+    let importedCount = 0, latestVenue = "", latestTheatre = "";
+    for (const { file, data } of contents) {
+      if (referencedFiles.has(file.name.toLowerCase()) && !Array.isArray(data.screens)) continue;
+      const venue = String(data.venue_code || file.name.match(/^([A-Za-z0-9]{2,8})/)?.[1] || selectedVenue()).toUpperCase();
+      if (!/^[A-Z0-9]{2,8}$/.test(venue)) continue;
+      const current = theatres[venue] || { theatre: data.theatre || "", screens: {} };
+      if (Array.isArray(data.screens)) {
+        for (const item of data.screens) {
+          const screenData = byFilename.get(String(item.file || "").toLowerCase());
+          if (screenData?.rows) { current.screens[item.name] = normalizeLayout(screenData); importedCount++; }
+        }
+      } else if (data.screens && typeof data.screens === "object") {
+        Object.entries(data.screens).forEach(([name, layout]) => { current.screens[name] = normalizeLayout(layout); importedCount++; });
+      } else if (Array.isArray(data.rows)) {
+        const name = data.screen_name || data.name || file.name.replace(/\.json$/i, "");
+        current.screens[name] = normalizeLayout(data);
+        importedCount++;
+      }
+      current.theatre = data.theatre || current.theatre;
+      theatres[venue] = current;
+      latestVenue = venue;
+      latestTheatre = current.theatre || "";
+    }
+    if (!importedCount) throw new Error("No screen layouts found. Select screen JSON files, or select index.json with its screen files.");
     localStorage.setItem(LAYOUTS_KEY, JSON.stringify(theatres));
-    $("venue-code").value = venue; $("theatre-name").value = current.theatre || "";
+    $("venue-code").value = latestVenue; $("theatre-name").value = latestTheatre;
     renderVenueList(); refreshSavedScreens();
-    const first = Object.keys(screenData)[0];
+    const first = Object.keys(theatres[latestVenue]?.screens || {})[0];
     if (first) { $("saved-layout").value = first; selectScreen(first); }
-    setStatus("layout-status", `Imported ${Object.keys(screenData).length} screen(s) for ${venue} into this browser.`);
+    setStatus("layout-status", `Imported ${importedCount} screen layout(s) into this browser.`);
   } catch (error) { setStatus("layout-status", error.message, true); }
 });
 
