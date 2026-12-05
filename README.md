@@ -7,6 +7,7 @@ A small BookMyShow seat monitor. The scraper checks configured shows, matches av
 - `seat_tracker/config.py` — environment settings, seat status codes, and cinema links.
 - `seat_tracker/storage.py` — JSON loading and saving.
 - `seat_tracker/seats.py` — BookMyShow polling, layout parsing, category handling, and seat matching.
+- `seat_tracker/layout_probe.py` — read-only helper that fetches raw layout data from a pasted BookMyShow link.
 - `seat_tracker/notifications.py` — Telegram and ntfy delivery.
 - `seat_tracker/reporting.py` — outage history and status message formatting.
 - `seat_tracker/checkout.py` — optional checkout pipeline, guarded by a global switch and each show's `autobook` setting.
@@ -25,6 +26,8 @@ Edit the provided `.env` file and fill in the Telegram values. The ntfy settings
 ```sh
 python -m seat_tracker
 ```
+
+To fetch raw seat-layout data for the theatre layout builder, run `python -m seat_tracker.layout_probe` and paste the BookMyShow seat-layout URL. It saves a text file and tries to copy the raw value to the clipboard.
 
 `NTFY_SEAT_TOPIC` enables phone push alerts. `NTFY_URL` can point to a self-hosted ntfy server. The legacy `python seat_scraper.py` command remains available.
 
