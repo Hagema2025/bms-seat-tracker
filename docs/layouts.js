@@ -4,6 +4,8 @@ const PALETTE = ["#47d7a0", "#f5c84b", "#82a7ef", "#e97078", "#b59be8", "#50c5cf
 let theatres = readTheatres();
 let categories = [{ code: "A", name: "Standard", color: PALETTE[0] }];
 let rows = [];
+const DEFAULT_SCREEN_CONFIG = { label: "SCREEN", width: 70, height: 34, x: 50, y: 8, style: "curved", message: "All eyes this way please" };
+let screenConfig = { ...DEFAULT_SCREEN_CONFIG };
 
 function readTheatres() {
   try {
@@ -82,6 +84,7 @@ function expandPattern(spec) {
 function buildRows() {
   const labels = new Set();
   return rows.map((row, index) => {
+    if (row.spacer) return { spacer: true, gap: Math.max(12, Math.min(56, Number(row.gap) || 24)), slots: [] };
     const label = String(row.label || "").trim().toUpperCase();
     if (!/^[A-Z0-9]{1,3}$/.test(label)) throw new Error(`Row ${index + 1} needs a 1–3 character label.`);
     if (labels.has(label)) throw new Error(`Row ${label} appears more than once.`);
@@ -93,9 +96,36 @@ function buildRows() {
 function renderRows() {
   const host = $("rows");
   host.replaceChildren();
+  const makeMoves = index => {
+    const moves = document.createElement("div");
+    moves.className = "move-buttons";
+    [["↑", -1], ["↓", 1]].forEach(([labelText, delta]) => {
+      const button = document.createElement("button");
+      button.type = "button"; button.textContent = labelText; button.title = delta < 0 ? "Move up" : "Move down";
+      button.disabled = index + delta < 0 || index + delta >= rows.length;
+      button.addEventListener("click", () => { [rows[index], rows[index + delta]] = [rows[index + delta], rows[index]]; renderRows(); });
+      moves.append(button);
+    });
+    const remove = document.createElement("button");
+    remove.type = "button"; remove.textContent = "×"; remove.title = "Remove row";
+    remove.addEventListener("click", () => { rows.splice(index, 1); renderRows(); });
+    moves.append(remove);
+    return moves;
+  };
   rows.forEach((row, index) => {
     const line = document.createElement("div");
     line.className = "layout-row-line";
+    if (row.spacer) {
+      line.classList.add("spacer");
+      const label = document.createElement("strong"); label.textContent = "EMPTY ROW / AISLE";
+      const gap = document.createElement("select");
+      [[12, "Small gap"], [24, "Medium gap"], [40, "Large gap"], [56, "Extra large"]].forEach(([value, text]) => gap.add(new Option(text, value)));
+      gap.value = String(row.gap || 24);
+      gap.addEventListener("change", () => { row.gap = Number(gap.value); renderPreview(); });
+      line.append(label, gap, makeMoves(index));
+      host.append(line);
+      return;
+    }
     const label = document.createElement("input");
     label.value = row.label; label.maxLength = 3; label.title = "Row label";
     label.addEventListener("input", () => { row.label = label.value; renderPreview(); });
@@ -107,20 +137,7 @@ function renderRows() {
     categories.forEach(item => category.add(new Option(`${item.code} · ${item.name}`, item.code)));
     category.value = row.category;
     category.addEventListener("change", () => { row.category = category.value; renderPreview(); });
-    const moves = document.createElement("div");
-    moves.className = "move-buttons";
-    [["↑", -1], ["↓", 1]].forEach(([labelText, delta]) => {
-      const button = document.createElement("button");
-      button.type = "button"; button.textContent = labelText; button.title = delta < 0 ? "Move row up" : "Move row down";
-      button.disabled = index + delta < 0 || index + delta >= rows.length;
-      button.addEventListener("click", () => { [rows[index], rows[index + delta]] = [rows[index + delta], rows[index]]; renderRows(); });
-      moves.append(button);
-    });
-    const remove = document.createElement("button");
-    remove.type = "button"; remove.textContent = "×"; remove.title = "Remove row";
-    remove.addEventListener("click", () => { rows.splice(index, 1); renderRows(); });
-    moves.append(remove);
-    line.append(label, pattern, category, moves);
+    line.append(label, pattern, category, makeMoves(index));
     host.append(line);
   });
   renderPreview();
@@ -133,6 +150,13 @@ function renderPreview() {
     const preview = $("seat-preview");
     preview.replaceChildren();
     built.forEach(row => {
+      if (row.spacer) {
+        const gap = document.createElement("div");
+        gap.className = "preview-gap-row";
+        gap.style.height = `${row.gap}px`;
+        preview.append(gap);
+        return;
+      }
       const line = document.createElement("div");
       line.className = "preview-row";
       const label = document.createElement("span");
@@ -149,8 +173,8 @@ function renderPreview() {
       line.append(label, places);
       preview.append(line);
     });
-    $("layout-summary").textContent = `${built.length} rows · ${seats} seats`;
-    $("screen-preview").textContent = $("screen-name").value.trim() || "SCREEN";
+    $("layout-summary").textContent = `${built.filter(row => !row.spacer).length} rows · ${seats} seats`;
+    renderScreenPreview();
     setStatus("layout-status", "");
   } catch (error) {
     $("layout-summary").textContent = error.message;
@@ -192,7 +216,7 @@ function parseRawLayout(raw) {
   const categoriesByCode = new Map();
   categoryDefs.forEach(definition => {
     const fields = definition.split(":");
-    if (fields[0]) categoriesByCode.set(fields[0], fields[1] || fields[0]);
+    if (fields[1]) categoriesByCode.set(fields[1], fields[0] || fields[1]);
   });
   const foundCodes = new Set();
   const parsedRows = [];
@@ -201,6 +225,7 @@ function parseRawLayout(raw) {
     if (fields.length < 3) return;
     const category = fields[0] || "A";
     const label = fields[1];
+    if (!label && rawRow.startsWith("::")) { parsedRows.push({ spacer: true, gap: 24 }); return; }
     if (!/^[A-Za-z0-9]{1,3}$/.test(label)) return;
     foundCodes.add(category);
     const slots = [];
@@ -225,21 +250,64 @@ function normalizeLayout(layout) {
   else importedCategories = Object.entries(layout.categories || { A: "Standard" }).map(([code, name], index) => ({ code, name: typeof name === "string" ? name : (name.name || code), color: layout.catMeta?.[code]?.color || PALETTE[index % PALETTE.length] }));
   if (!importedCategories.length) importedCategories = [{ code: "A", name: "Standard", color: PALETTE[0] }];
   let importedRows = [];
-  if (Array.isArray(layout.src)) importedRows = layout.src.filter(row => !row.spacer).map(row => ({ label: row.label, spec: row.spec, category: importedCategories[Number(row.cat) || 0]?.code || importedCategories[0].code }));
-  else importedRows = (layout.rows || []).filter(row => row && (row.label || row.row)).map(row => {
+  if (Array.isArray(layout.src)) importedRows = layout.src.map(row => row.spacer ? ({ spacer: true, gap: Number(row.gap) || 24 }) : ({ label: row.label, spec: row.spec, category: importedCategories[Number(row.cat) || 0]?.code || importedCategories[0].code }));
+  else importedRows = (layout.rows || []).filter(row => row && (row.spacer || row.label || row.row)).map(row => {
+    if (row.spacer) return { spacer: true, gap: Number(row.gap) || 24 };
     const category = row.category || row.cat || row.slots?.find(Boolean)?.[0] || importedCategories[0].code;
     const spec = row.spec || compressSlots((row.slots || []).map(slot => Array.isArray(slot) ? slot[2] : slot?.num || null));
     return { label: row.label || row.row, spec, category: importedCategories.some(item => item.code === category) ? category : importedCategories[0].code };
   });
-  return { categories: importedCategories, rows: importedRows };
+  return { categories: importedCategories, rows: importedRows, screenConfig: { ...DEFAULT_SCREEN_CONFIG, ...(layout.screenConfig || {}) } };
 }
 
 function setEditor(layout) {
   const normalized = normalizeLayout(layout || {});
   categories = normalized.categories;
   rows = normalized.rows;
+  screenConfig = normalized.screenConfig;
+  applyScreenControls();
   renderCategories();
   renderRows();
+}
+function readScreenControls() {
+  screenConfig = {
+    label: $("screen-label").value.trim() || "SCREEN",
+    width: Math.max(20, Math.min(100, Number($("screen-width").value) || 70)),
+    height: Math.max(8, Math.min(160, Number($("screen-height").value) || 34)),
+    x: Math.max(5, Math.min(95, Number($("screen-x").value) || 50)),
+    y: Math.max(0, Math.min(500, Number($("screen-y").value) || 0)),
+    style: $("screen-shape").value || "curved",
+    message: $("screen-message").value.trim()
+  };
+  renderScreenPreview();
+}
+function applyScreenControls() {
+  $("screen-label").value = screenConfig.label;
+  $("screen-width").value = screenConfig.width;
+  $("screen-height").value = screenConfig.height;
+  $("screen-x").value = screenConfig.x;
+  $("screen-y").value = screenConfig.y;
+  $("screen-shape").value = screenConfig.style;
+  $("screen-message").value = screenConfig.message || "";
+  renderScreenPreview();
+}
+function renderScreenPreview() {
+  const screen = $("screen-preview");
+  const area = $("screen-area");
+  const label = screenConfig.label || "SCREEN";
+  screen.textContent = label;
+  screen.className = `preview-screen ${["flat", "angled"].includes(screenConfig.style) ? screenConfig.style : "curved"}`;
+  screen.style.width = `${screenConfig.width}%`;
+  screen.style.height = `${screenConfig.height}px`;
+  screen.style.left = `${screenConfig.x}%`;
+  screen.style.top = `${screenConfig.y}px`;
+  area.style.height = `${Math.max(104, screenConfig.y + screenConfig.height + 48)}px`;
+  const message = $("screen-preview-message");
+  message.textContent = screenConfig.message || "";
+  message.style.display = screenConfig.message ? "block" : "none";
+  message.style.left = `${screenConfig.x}%`;
+  message.style.top = `${screenConfig.y + screenConfig.height + 5}px`;
+  document.querySelectorAll("[data-screen-x]").forEach(button => button.classList.toggle("active", Math.abs(Number(button.dataset.screenX) - screenConfig.x) <= 2));
 }
 function selectedVenue() { return $("venue-code").value.trim().toUpperCase(); }
 function refreshSavedScreens(selected = "") {
@@ -351,15 +419,24 @@ $("generate-rows").addEventListener("click", () => {
   } catch (error) { setStatus("layout-status", error.message, true); }
 });
 $("add-row").addEventListener("click", () => { rows.push({ label: "", spec: "1-10", category: categories[0]?.code || "A" }); renderRows(); });
+$("add-gap").addEventListener("click", () => { rows.push({ spacer: true, gap: 24 }); renderRows(); });
 $("reverse-rows").addEventListener("click", () => { rows.reverse(); renderRows(); });
 $("clear-rows").addEventListener("click", () => { if (confirm("Clear every row from this layout?")) { rows = []; renderRows(); } });
 $("screen-name").addEventListener("input", renderPreview);
+[
+  "screen-label", "screen-width", "screen-height", "screen-x", "screen-y", "screen-message"
+].forEach(id => $(id).addEventListener("input", readScreenControls));
+$("screen-shape").addEventListener("change", readScreenControls);
+document.querySelectorAll("[data-screen-x]").forEach(button => button.addEventListener("click", () => {
+  $("screen-x").value = button.dataset.screenX;
+  readScreenControls();
+}));
 $("venue-code").addEventListener("change", () => refreshSavedScreens());
 $("load-venue").addEventListener("click", loadVenueFiles);
 $("saved-layout").addEventListener("change", event => selectScreen(event.target.value));
-$("new-screen").addEventListener("click", () => { $("saved-layout").value = ""; $("screen-name").value = ""; categories = [{ code: "A", name: "Standard", color: PALETTE[0] }]; rows = []; renderCategories(); renderRows(); });
+$("new-screen").addEventListener("click", () => { $("saved-layout").value = ""; $("screen-name").value = ""; categories = [{ code: "A", name: "Standard", color: PALETTE[0] }]; rows = []; screenConfig = { ...DEFAULT_SCREEN_CONFIG }; applyScreenControls(); renderCategories(); renderRows(); });
 $("parse-raw").addEventListener("click", () => {
-  try { rows = parseRawLayout($("raw-data").value); renderCategories(); renderRows(); setStatus("raw-status", `Parsed ${rows.length} rows. Review the preview and adjust the layout before saving.`); }
+  try { rows = parseRawLayout($("raw-data").value); renderCategories(); renderRows(); setStatus("raw-status", `Parsed ${rows.filter(row => !row.spacer).length} seat rows and ${categories.length} categories. Review the preview and adjust the layout before saving.`); }
   catch (error) { setStatus("raw-status", error.message, true); }
 });
 $("save-layout").addEventListener("click", () => {
@@ -371,7 +448,7 @@ $("save-layout").addEventListener("click", () => {
     if (!$("theatre-name").value.trim() || !screen) throw new Error("Enter the theatre and screen names.");
     if (!built.length) throw new Error("Add at least one row.");
     const screens = theatres[venue]?.screens || {};
-    screens[screen] = { categories: categories.map(category => ({ ...category })), rows: built.map(row => ({ label: row.label, category: row.category, spec: row.spec })) };
+    screens[screen] = { categories: categories.map(category => ({ ...category })), rows: built.map(row => row.spacer ? ({ spacer: true, gap: row.gap }) : ({ label: row.label, category: row.category, spec: row.spec })), screenConfig: { ...screenConfig } };
     theatres[venue] = { theatre: $("theatre-name").value.trim(), screens };
     localStorage.setItem(LAYOUTS_KEY, JSON.stringify(theatres));
     refreshSavedScreens(screen); renderVenueList(); renderPreview();
@@ -385,7 +462,7 @@ $("export-screen").addEventListener("click", () => {
   try { built = buildRows(); } catch (error) { return setStatus("layout-status", error.message, true); }
   if (!/^[A-Z0-9]{2,8}$/.test(venue)) return setStatus("layout-status", "Enter the venue code first.", true);
   if (!screen || !built.length) return setStatus("layout-status", "Enter a screen name and add at least one valid row.", true);
-  const layout = { categories: categories.map(category => ({ ...category })), rows: built.map(row => ({ label: row.label, category: row.category, spec: row.spec })) };
+  const layout = { categories: categories.map(category => ({ ...category })), rows: built.map(row => row.spacer ? ({ spacer: true, gap: row.gap }) : ({ label: row.label, category: row.category, spec: row.spec })), screenConfig: { ...screenConfig } };
   const filename = screenFiles(venue)[screen] || screenFileName(screen);
   downloadJson(filename, makeScreenFile(venue, screen, layout));
   setStatus("layout-status", `Downloaded ${filename}. Place it in docs/layouts/${venue}/.`);

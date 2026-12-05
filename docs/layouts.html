@@ -30,6 +30,23 @@
           <div class="setup-actions" style="margin-top:12px"><button class="setup-button secondary" id="load-venue" type="button">Load venue folder</button><button class="setup-button secondary" id="new-screen" type="button">＋ New screen</button><button class="setup-button secondary" id="import-layout" type="button">Import layout JSON</button><input id="layout-file" type="file" accept="application/json,.json" multiple hidden></div>
         </section>
         <section class="setup-card">
+          <h2>Screen position and appearance</h2>
+          <div class="field-grid">
+            <div class="field"><label for="screen-label">Screen label</label><input id="screen-label" value="SCREEN" maxlength="40"></div>
+            <div class="field"><label for="screen-width">Width (%)</label><input id="screen-width" type="number" min="20" max="100" value="70"></div>
+            <div class="field"><label for="screen-height">Height (px)</label><input id="screen-height" type="number" min="8" max="160" value="34"></div>
+            <div class="field"><label for="screen-y">Vertical position (px)</label><input id="screen-y" type="number" min="0" max="500" value="8"></div>
+            <div class="field wide">
+              <label for="screen-x">Horizontal position</label>
+              <input id="screen-x" type="range" min="5" max="95" step="1" value="50">
+              <div class="setup-actions" style="margin-top:7px"><button class="setup-button secondary" type="button" data-screen-x="15">← Left</button><button class="setup-button secondary" type="button" data-screen-x="50">Center</button><button class="setup-button secondary" type="button" data-screen-x="85">Right →</button></div>
+            </div>
+            <div class="field"><label for="screen-shape">Screen shape</label><select id="screen-shape"><option value="curved">Curved</option><option value="flat">Flat</option><option value="angled">Angled</option></select></div>
+            <div class="field"><label for="screen-message">Message below screen</label><input id="screen-message" maxlength="80" value="All eyes this way please"></div>
+          </div>
+          <p class="setup-help">Adjust screen placement independently of the seat rows. The preview updates as you change these controls.</p>
+        </section>
+        <section class="setup-card">
           <h2>Build from raw seat data</h2>
           <div class="field"><label for="raw-data">BookMyShow structural layout string</label><textarea id="raw-data" placeholder="Paste the raw strData value here (the text before and after the || separator)"></textarea><p class="field-help">From the project folder, run <code>python -m seat_tracker.layout_probe</code> and paste a BookMyShow seat-layout link. The helper saves the raw data and tries to copy it to your clipboard. It only reads the layout; it does not reserve seats.</p></div>
           <div class="setup-actions" style="margin-top:10px"><button class="setup-button secondary" id="parse-raw" type="button">Parse raw layout</button><span class="setup-status" id="raw-status" aria-live="polite"></span></div>
@@ -45,13 +62,13 @@
             <div class="field"><label for="row-seats">Seat pattern</label><input id="row-seats" value="1-20" placeholder="1-20 _ 21-30"></div>
             <div class="field"><label for="row-category">Category</label><select id="row-category"></select></div>
           </div>
-          <div class="setup-actions"><button class="setup-button secondary" id="generate-rows" type="button">Add row range</button><button class="setup-button secondary" id="add-row" type="button">＋ Single row</button><button class="setup-button secondary" id="reverse-rows" type="button">Reverse order</button><button class="setup-button danger" id="clear-rows" type="button">Clear rows</button></div>
+          <div class="setup-actions"><button class="setup-button secondary" id="generate-rows" type="button">Add row range</button><button class="setup-button secondary" id="add-row" type="button">＋ Single row</button><button class="setup-button secondary" id="add-gap" type="button">＋ Empty row / aisle</button><button class="setup-button secondary" id="reverse-rows" type="button">Reverse order</button><button class="setup-button danger" id="clear-rows" type="button">Clear rows</button></div>
           <p class="setup-help">Patterns support ranges and aisles, for example <code>1-10 _ 11-20</code> or <code>1-6 _3 7-14</code>. Use underscores for empty aisle slots.</p>
           <div class="layout-row-editor" id="rows" style="margin-top:14px"></div>
         </section>
         <section class="setup-card">
           <h2>Seat map preview</h2><div class="mini-metrics"><span id="layout-summary">0 rows · 0 seats</span><span>·</span><span>Order shown is front to back</span></div>
-          <div class="preview-wrap" style="margin-top:12px"><div class="preview-stage"><div class="preview-screen" id="screen-preview">SCREEN</div><div id="seat-preview"></div></div></div>
+          <div class="preview-wrap" style="margin-top:12px"><div class="preview-stage"><div class="preview-screen-area" id="screen-area"><div class="preview-screen curved" id="screen-preview">SCREEN</div><div class="preview-screen-message" id="screen-preview-message"></div></div><div id="seat-preview"></div></div></div>
         </section>
         <section class="setup-card">
           <h2>Keep this layout</h2><p class="setup-help">Layouts are saved on this device under a venue code and screen name. Export each screen as its own JSON file, plus the venue index. The future backend can write these files into <code>docs/layouts/&lt;VENUE_CODE&gt;/</code>.</p>
