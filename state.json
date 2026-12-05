@@ -15,7 +15,7 @@
             }
         },
         "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     63 free \u00b7 74 booked \u00b7 since 04 Dec 03:01 PM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     0 free \u00b7 16 booked \u00b7 since 04 Dec 03:01 PM",
-        "last_checked_ist": "2026-12-05 01:10:53 PM",
+        "last_checked_ist": "2026-12-05 01:15:51 PM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -1007,7 +1007,7 @@
                             14
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "13",
@@ -1016,7 +1016,7 @@
                             15
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "14",
@@ -1154,7 +1154,7 @@
                             14
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "13",
@@ -1163,7 +1163,7 @@
                             15
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "14",
@@ -1783,7 +1783,7 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-05 01:10:53 PM"
+        "seat_map_checked_ist": "2026-12-05 01:15:51 PM"
     },
     "INTO_93859_1477": {
         "open_cats": [
@@ -1800,8 +1800,8 @@
                 "at": "04 Dec 03:01 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     91 free \u00b7 46 booked \u00b7 since 04 Dec 03:01 PM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     0 free \u00b7 16 booked \u00b7 since 04 Dec 03:01 PM",
-        "last_checked_ist": "2026-12-05 01:10:53 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (bookings seen)\n     88 free \u00b7 49 booked \u00b7 since 04 Dec 03:01 PM\n\ud83d\udd13 EX (B): Open (bookings seen)\n     0 free \u00b7 16 booked \u00b7 since 04 Dec 03:01 PM",
+        "last_checked_ist": "2026-12-05 01:15:51 PM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -2337,7 +2337,7 @@
                             14
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "13",
@@ -2346,7 +2346,7 @@
                             15
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "14",
@@ -2355,7 +2355,7 @@
                             16
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "15",
@@ -3569,6 +3569,6 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-05 01:10:53 PM"
+        "seat_map_checked_ist": "2026-12-05 01:15:51 PM"
     }
 }
