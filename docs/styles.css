@@ -15,6 +15,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 70% -20%, #262535 0, transparent 42%), var(--bg); color: var(--text); }
 button, a { font: inherit; }
 button { color: inherit; }
