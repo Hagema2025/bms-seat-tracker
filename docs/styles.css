@@ -122,6 +122,7 @@ h1 span { color: var(--gold); }
 .seat:after { content: ''; position: absolute; left: 2px; right: 2px; bottom: -3px; height: 2px; background: inherit; border-radius: 2px; opacity: .8; }
 .seat.status-available { background: #17382f; border-color: #28674f; color: #82d7b0; }
 .seat.status-match { background: #a27b24; border-color: #f5ce5d; color: #fff2c3; box-shadow: 0 0 11px #f5c84b35; }
+.seat.preferred:not(.status-match) { border-color: #b48b36; box-shadow: inset 0 0 0 1px #7d602a; }
 .seat.status-booked { background: #292d36; border-color: #444a56; color: #727987; cursor: default; }
 .seat.status-hidden { background: #20232c; border-color: #383d48; color: #717887; cursor: default; }
 .seat.status-unknown { background: #212630; border-color: #394151; color: #818998; }
@@ -138,6 +139,7 @@ h1 span { color: var(--gold); }
 .legend-seat { display: inline-block; width: 11px; height: 10px; border-radius: 3px; border: 1px solid #394151; background: #212630; }
 .legend-seat.available { background: #17382f; border-color: #28674f; }
 .legend-seat.match { background: #a27b24; border-color: #f5ce5d; }
+.legend-seat.preferred { background: #17382f; border-color: #b48b36; box-shadow: inset 0 0 0 1px #7d602a; }
 .legend-seat.booked { background: #292d36; border-color: #444a56; }
 .map-disclaimer { color: #666e7c; text-align: right; font-size: 7px; line-height: 1.5; margin: 0; }
 .selected-seat-bar { display: flex; align-items: center; gap: 10px; padding: 9px 11px; border: 1px solid #574a2b; border-radius: 8px; margin-top: 12px; background: #211e17; }

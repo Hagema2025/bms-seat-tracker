@@ -193,6 +193,28 @@ function matchKeys(matches) {
   return new Set(matches.flatMap(match => match.seats.map(seat => `${seat.row}-${seat.num}`)));
 }
 
+function preferredSeatKeys(show, rows) {
+  const preferences = show.row_preferences || {};
+  if (!Object.keys(preferences).length) return new Set();
+  const count = Math.max(1, Number(show.seat_count) || 1);
+  const preferred = new Set();
+
+  rows.forEach(row => {
+    if (!Object.hasOwn(preferences, row.row)) return;
+    const allowed = new Set((preferences[row.row] || []).map(String));
+    const candidates = (row.seats || [])
+      .filter(seat => seat.num !== undefined && (allowed.size === 0 || allowed.has(String(seat.num))))
+      .sort((a, b) => Number(a.idx) - Number(b.idx));
+    for (let start = 0; start <= candidates.length - count; start++) {
+      const block = candidates.slice(start, start + count);
+      const adjacent = block.every((seat, index) => index === 0 ||
+        Number(seat.idx) === Number(block[index - 1].idx) + (block[index - 1].idxs || [block[index - 1].idx]).length);
+      if (adjacent) block.forEach(seat => preferred.add(`${row.row}-${seat.num}`));
+    }
+  });
+  return preferred;
+}
+
 function getStats(state, rows) {
   const seats = rows.flatMap(row => row.seats).filter(seat => seat.status !== "space");
   let available = seats.filter(seat => seat.status === "available" || seat.status === "match").length;
@@ -237,7 +259,7 @@ function renderSelectedShow() {
   els.dataWarning.hidden = !state.seat_map_checked_ist;
   els.syncTime.textContent = state.last_checked_ist ? formatPolled(state.last_checked_ist) : "Waiting for first poll";
   renderMatches(matches);
-  renderMap(rows, matches);
+  renderMap(rows, matches, preferredSeatKeys(show, rows));
 }
 
 function formatPolled(value) {
@@ -270,17 +292,18 @@ function renderMatches(matches) {
   });
 }
 
-function createSeatButton(seat, row, matchSet) {
+function createSeatButton(seat, row, matchSet, preferredSet) {
   const index = Number(seat.idx);
   const num = seat.num === undefined ? "" : String(seat.num);
   const key = num ? `${row}-${num}` : "";
   const isMatch = key && matchSet.has(key);
+  const isPreferred = key && preferredSet.has(key);
   const status = isMatch ? "match" : (seat.status || "unknown");
   const button = document.createElement("button");
   button.type = "button";
-  button.className = `seat status-${status}${selectedSeat?.row === row && String(selectedSeat?.num) === num ? " selected" : ""}`;
+  button.className = `seat status-${status}${isPreferred ? " preferred" : ""}${selectedSeat?.row === row && String(selectedSeat?.num) === num ? " selected" : ""}`;
   button.textContent = num;
-  button.title = num ? `Row ${row}, seat ${num} · ${status}` : status;
+  button.title = num ? `Row ${row}, seat ${num} · ${status}${isPreferred ? " · preferred pair" : ""}` : status;
   button.setAttribute("aria-label", button.title);
   if (["space", "booked", "hidden"].includes(status) || !num) button.disabled = true;
   else button.addEventListener("click", () => {
@@ -290,7 +313,7 @@ function createSeatButton(seat, row, matchSet) {
   return button;
 }
 
-function renderMap(rows, matches) {
+function renderMap(rows, matches, preferredSet = new Set()) {
   const matchSet = matchKeys(matches);
   const hasPositions = rows.length > 0 && rows.some(row => row.seats?.length);
   els.mapEmpty.hidden = hasPositions;
@@ -327,10 +350,10 @@ function renderMap(rows, matches) {
       });
       for (let slotIndex = 0; slotIndex < width; slotIndex++) {
         const seat = slots.get(slotIndex);
-        if (seat) line.append(createSeatButton(seat, row.row, matchSet));
+        if (seat) line.append(createSeatButton(seat, row.row, matchSet, preferredSet));
         else {
           const unknown = { idx: slotIndex, num: "", status: "space" };
-          line.append(createSeatButton(unknown, row.row, matchSet));
+          line.append(createSeatButton(unknown, row.row, matchSet, preferredSet));
         }
       }
       container.append(line);
