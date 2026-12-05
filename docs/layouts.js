@@ -4,7 +4,7 @@ const PALETTE = ["#47d7a0", "#f5c84b", "#82a7ef", "#e97078", "#b59be8", "#50c5cf
 let theatres = readTheatres();
 let categories = [{ code: "A", name: "Standard", color: PALETTE[0] }];
 let rows = [];
-const DEFAULT_SCREEN_CONFIG = { label: "SCREEN", width: 70, height: 34, x: 50, y: 8, style: "curved", message: "All eyes this way please" };
+const DEFAULT_SCREEN_CONFIG = { label: "SCREEN", width: 70, height: 34, x: 50, y: 8, position: "bottom", style: "curved", message: "All eyes this way please" };
 let screenConfig = { ...DEFAULT_SCREEN_CONFIG };
 
 function readTheatres() {
@@ -90,7 +90,9 @@ function buildRows() {
     if (labels.has(label)) throw new Error(`Row ${label} appears more than once.`);
     labels.add(label);
     if (!categories.some(category => category.code === row.category)) throw new Error(`Row ${label} has no valid category.`);
-    return { label, category: row.category, spec: String(row.spec || "").trim(), slots: expandPattern(row.spec) };
+    const slots = expandPattern(row.spec);
+    const seatCategories = Array.isArray(row.seatCategories) && row.seatCategories.length === slots.length ? row.seatCategories : null;
+    return { label, category: row.category, spec: String(row.spec || "").trim(), slots, seatCategories };
   });
 }
 function renderRows() {
@@ -136,7 +138,7 @@ function renderRows() {
     category.dataset.rowCategory = "";
     categories.forEach(item => category.add(new Option(`${item.code} · ${item.name}`, item.code)));
     category.value = row.category;
-    category.addEventListener("change", () => { row.category = category.value; renderPreview(); });
+    category.addEventListener("change", () => { row.category = category.value; row.seatCategories = null; renderPreview(); });
     line.append(label, pattern, category, makeMoves(index));
     host.append(line);
   });
@@ -163,11 +165,14 @@ function renderPreview() {
       label.className = "preview-row-label"; label.textContent = row.label;
       const places = document.createElement("span");
       places.className = "preview-seats";
-      const color = categoryByCode[row.category]?.color || PALETTE[0];
-      row.slots.forEach(seat => {
+      row.slots.forEach((seat, slotIndex) => {
         const node = document.createElement("span");
         if (seat === null) node.className = "preview-gap";
-        else { node.className = "preview-seat"; node.textContent = seat; node.style.setProperty("--seat-color", color); seats++; }
+        else {
+          const seatCategory = row.seatCategories?.[slotIndex] || row.category;
+          const color = categoryByCode[seatCategory]?.color || categoryByCode[row.category]?.color || PALETTE[0];
+          node.className = "preview-seat"; node.textContent = seat; node.style.setProperty("--seat-color", color); seats++;
+        }
         places.append(node);
       });
       line.append(label, places);
@@ -223,21 +228,26 @@ function parseRawLayout(raw) {
   rowsData.split("|").forEach(rawRow => {
     const fields = rawRow.split(":");
     if (fields.length < 3) return;
-    const category = fields[0] || "A";
     const label = fields[1];
     if (!label && rawRow.startsWith("::")) { parsedRows.push({ spacer: true, gap: 24 }); return; }
     if (!/^[A-Za-z0-9]{1,3}$/.test(label)) return;
-    foundCodes.add(category);
     const slots = [];
+    const seatCategories = [];
     let previousSeat = null;
     fields.slice(2).forEach(slot => {
       const number = bmsSlotNumber(slot);
-      if (number === null || number === "0" || slot[1] === "0") { slots.push(null); previousSeat = null; return; }
-      if (String(number) === String(previousSeat)) slots.push(null);
-      else slots.push(String(number).toUpperCase());
+      if (number === null || number === "0" || slot[1] === "0") { slots.push(null); seatCategories.push(null); previousSeat = null; return; }
+      const categoryCode = slot[0] || "A";
+      foundCodes.add(categoryCode);
+      if (String(number) === String(previousSeat)) { slots.push(null); seatCategories.push(null); }
+      else { slots.push(String(number).toUpperCase()); seatCategories.push(categoryCode); }
       previousSeat = number;
     });
-    if (slots.some(Boolean)) parsedRows.push({ label: label.toUpperCase(), category, spec: compressSlots(slots) });
+    if (slots.some(Boolean)) {
+      const categoryCounts = seatCategories.filter(Boolean).reduce((counts, code) => (counts[code] = (counts[code] || 0) + 1, counts), {});
+      const category = Object.keys(categoryCounts).sort((a, b) => categoryCounts[b] - categoryCounts[a])[0] || "A";
+      parsedRows.push({ label: label.toUpperCase(), category, seatCategories, spec: compressSlots(slots) });
+    }
   });
   if (!parsedRows.length) throw new Error("No seat rows found. Paste the complete structural string, including its row section.");
   categories = [...foundCodes].map((code, index) => ({ code, name: categoriesByCode.get(code) || code, color: PALETTE[index % PALETTE.length] }));
@@ -250,12 +260,13 @@ function normalizeLayout(layout) {
   else importedCategories = Object.entries(layout.categories || { A: "Standard" }).map(([code, name], index) => ({ code, name: typeof name === "string" ? name : (name.name || code), color: layout.catMeta?.[code]?.color || PALETTE[index % PALETTE.length] }));
   if (!importedCategories.length) importedCategories = [{ code: "A", name: "Standard", color: PALETTE[0] }];
   let importedRows = [];
-  if (Array.isArray(layout.src)) importedRows = layout.src.map(row => row.spacer ? ({ spacer: true, gap: Number(row.gap) || 24 }) : ({ label: row.label, spec: row.spec, category: importedCategories[Number(row.cat) || 0]?.code || importedCategories[0].code }));
+  if (Array.isArray(layout.src)) importedRows = layout.src.map(row => row.spacer ? ({ spacer: true, gap: Number(row.gap) || 24 }) : ({ label: row.label, spec: row.spec, category: importedCategories[Number(row.cat) || 0]?.code || importedCategories[0].code, ...(Array.isArray(row.seatCategories) ? { seatCategories: row.seatCategories } : {}) }));
   else importedRows = (layout.rows || []).filter(row => row && (row.spacer || row.label || row.row)).map(row => {
     if (row.spacer) return { spacer: true, gap: Number(row.gap) || 24 };
     const category = row.category || row.cat || row.slots?.find(Boolean)?.[0] || importedCategories[0].code;
     const spec = row.spec || compressSlots((row.slots || []).map(slot => Array.isArray(slot) ? slot[2] : slot?.num || null));
-    return { label: row.label || row.row, spec, category: importedCategories.some(item => item.code === category) ? category : importedCategories[0].code };
+    const seatCategories = row.seatCategories || (row.slots || []).map(slot => Array.isArray(slot) ? slot[0] : slot?.category || null);
+    return { label: row.label || row.row, spec, category: importedCategories.some(item => item.code === category) ? category : importedCategories[0].code, ...(seatCategories.some(Boolean) ? { seatCategories } : {}) };
   });
   return { categories: importedCategories, rows: importedRows, screenConfig: { ...DEFAULT_SCREEN_CONFIG, ...(layout.screenConfig || {}) } };
 }
@@ -276,6 +287,7 @@ function readScreenControls() {
     height: Math.max(8, Math.min(160, Number($("screen-height").value) || 34)),
     x: Math.max(5, Math.min(95, Number($("screen-x").value) || 50)),
     y: Math.max(0, Math.min(500, Number($("screen-y").value) || 0)),
+    position: $("screen-position").value === "top" ? "top" : "bottom",
     style: $("screen-shape").value || "curved",
     message: $("screen-message").value.trim()
   };
@@ -287,6 +299,7 @@ function applyScreenControls() {
   $("screen-height").value = screenConfig.height;
   $("screen-x").value = screenConfig.x;
   $("screen-y").value = screenConfig.y;
+  $("screen-position").value = screenConfig.position === "top" ? "top" : "bottom";
   $("screen-shape").value = screenConfig.style;
   $("screen-message").value = screenConfig.message || "";
   renderScreenPreview();
@@ -294,6 +307,9 @@ function applyScreenControls() {
 function renderScreenPreview() {
   const screen = $("screen-preview");
   const area = $("screen-area");
+  const stage = area.parentElement;
+  if (screenConfig.position === "top") stage.insertBefore(area, $("seat-preview"));
+  else stage.append(area);
   const label = screenConfig.label || "SCREEN";
   screen.textContent = label;
   screen.className = `preview-screen ${["flat", "angled"].includes(screenConfig.style) ? screenConfig.style : "curved"}`;
@@ -427,6 +443,7 @@ $("screen-name").addEventListener("input", renderPreview);
   "screen-label", "screen-width", "screen-height", "screen-x", "screen-y", "screen-message"
 ].forEach(id => $(id).addEventListener("input", readScreenControls));
 $("screen-shape").addEventListener("change", readScreenControls);
+$("screen-position").addEventListener("change", readScreenControls);
 document.querySelectorAll("[data-screen-x]").forEach(button => button.addEventListener("click", () => {
   $("screen-x").value = button.dataset.screenX;
   readScreenControls();
@@ -448,7 +465,7 @@ $("save-layout").addEventListener("click", () => {
     if (!$("theatre-name").value.trim() || !screen) throw new Error("Enter the theatre and screen names.");
     if (!built.length) throw new Error("Add at least one row.");
     const screens = theatres[venue]?.screens || {};
-    screens[screen] = { categories: categories.map(category => ({ ...category })), rows: built.map(row => row.spacer ? ({ spacer: true, gap: row.gap }) : ({ label: row.label, category: row.category, spec: row.spec })), screenConfig: { ...screenConfig } };
+    screens[screen] = { categories: categories.map(category => ({ ...category })), rows: built.map(row => row.spacer ? ({ spacer: true, gap: row.gap }) : ({ label: row.label, category: row.category, spec: row.spec, ...(row.seatCategories ? { seatCategories: row.seatCategories } : {}) })), screenConfig: { ...screenConfig } };
     theatres[venue] = { theatre: $("theatre-name").value.trim(), screens };
     localStorage.setItem(LAYOUTS_KEY, JSON.stringify(theatres));
     refreshSavedScreens(screen); renderVenueList(); renderPreview();
@@ -462,7 +479,7 @@ $("export-screen").addEventListener("click", () => {
   try { built = buildRows(); } catch (error) { return setStatus("layout-status", error.message, true); }
   if (!/^[A-Z0-9]{2,8}$/.test(venue)) return setStatus("layout-status", "Enter the venue code first.", true);
   if (!screen || !built.length) return setStatus("layout-status", "Enter a screen name and add at least one valid row.", true);
-  const layout = { categories: categories.map(category => ({ ...category })), rows: built.map(row => row.spacer ? ({ spacer: true, gap: row.gap }) : ({ label: row.label, category: row.category, spec: row.spec })), screenConfig: { ...screenConfig } };
+  const layout = { categories: categories.map(category => ({ ...category })), rows: built.map(row => row.spacer ? ({ spacer: true, gap: row.gap }) : ({ label: row.label, category: row.category, spec: row.spec, ...(row.seatCategories ? { seatCategories: row.seatCategories } : {}) })), screenConfig: { ...screenConfig } };
   const filename = screenFiles(venue)[screen] || screenFileName(screen);
   downloadJson(filename, makeScreenFile(venue, screen, layout));
   setStatus("layout-status", `Downloaded ${filename}. Place it in docs/layouts/${venue}/.`);
