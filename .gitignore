@@ -3,3 +3,4 @@
 node_modules/
 __pycache__/
 *.py[cod]
+seat_layout_raw_*.txt

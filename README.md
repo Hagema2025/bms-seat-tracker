@@ -7,6 +7,7 @@ A small BookMyShow seat monitor. The scraper checks configured shows, matches av
 - `seat_tracker/config.py` — environment settings, seat status codes, and cinema links.
 - `seat_tracker/storage.py` — JSON loading and saving.
 - `seat_tracker/seats.py` — BookMyShow polling, layout parsing, category handling, and seat matching.
+- `seat_tracker/layout_probe.py` — read-only command-line helper that fetches raw layout data from a pasted BookMyShow link.
 - `seat_tracker/notifications.py` — Telegram and ntfy delivery.
 - `seat_tracker/reporting.py` — outage history and status message formatting.
 - `seat_tracker/checkout.py` — optional checkout pipeline, guarded by a global switch and each show's `autobook` setting.
@@ -43,5 +44,7 @@ The tracker copies source shows into `seat_tracker_shows.json` and never writes 
 ## Website
 
 The static dashboard in `docs/` reads `seat_tracker_shows.json` and `state.json` from the repository's `main` branch. The Python scraper writes a per-seat snapshot into `state.json`; the page refreshes the JSON every minute and presents the same snapshot in 2D and perspective 3D views. The show builder at `docs/shows.html` and theatre layout builder at `docs/layouts.html` keep drafts in browser storage and offer JSON downloads. They do not write to repository files; a backend can be added later. No npm install or build step is needed. To publish it with GitHub Pages, select the `ui` branch and `/docs` as the Pages source. The repository's main-branch JSON files must be accessible to the browser for the dashboard data to load.
+
+To fetch raw seat structure from a show link, run `python -m seat_tracker.layout_probe` from the project folder and paste the BookMyShow seat-layout URL. The helper saves a `.txt` copy and tries to copy the value to the clipboard for pasting into the layout builder.
 
 The layout convention is `docs/layouts/<VENUE_CODE>/index.json` plus one `<screen-slug>.json` file per screen. The show setup page can read these published indexes and use a selected layout's row names when building preferred-seat settings.
