@@ -10,7 +10,7 @@ const els = Object.fromEntries([
   "seat-request", "book-link", "metric-free", "metric-booked", "metric-matches", "metric-polled",
   "map-row-count", "map-stage", "seat-map", "viewpoint", "perspective-map", "view-seat", "map-empty",
   "match-list", "data-warning", "selected-seat-bar", "selected-seat-label", "clear-seat", "footer-year"
-].map(id => [id, document.getElementById(id)]));
+].map(id => [id.replace(/-([a-z])/g, (_, letter) => letter.toUpperCase()), document.getElementById(id)]));
 
 let shows = [];
 let snapshots = {};
