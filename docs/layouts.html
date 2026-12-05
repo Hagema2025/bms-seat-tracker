@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>Theatre Layouts · Gotham Seat Watch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+  <div class="setup-shell">
+    <header class="setup-header">
+      <a class="setup-brand" href="index.html"><span class="brand-mark">🦇</span><span><strong>GOTHAM</strong><small>SEAT WATCH · SETUP</small></span></a>
+      <nav class="setup-nav" aria-label="Setup pages"><a href="index.html">Dashboard</a><a href="shows.html">Shows</a><a class="active" href="layouts.html">Theatre layouts</a></nav>
+    </header>
+    <section class="setup-intro"><p class="setup-eyebrow">REUSABLE THEATRE MAPS</p><h1>Build a screen layout.</h1><p>Save a reusable seat arrangement for each theatre and screen. Start from the raw BookMyShow layout data or construct rows manually.</p></section>
+    <div class="setup-grid">
+      <main class="setup-main">
+        <section class="setup-card">
+          <h2>Theatre and screen</h2>
+          <div class="field-grid">
+            <div class="field"><label for="venue-code">Venue code</label><input id="venue-code" maxlength="8" placeholder="INTO" autocapitalize="characters"></div>
+            <div class="field"><label for="theatre-name">Theatre name</label><input id="theatre-name" maxlength="120" placeholder="INOX: The Marina Mall, OMR"></div>
+            <div class="field"><label for="screen-name">Screen / auditorium</label><input id="screen-name" maxlength="60" placeholder="Audi 1"></div>
+            <div class="field"><label for="saved-layout">Saved screens for this venue</label><select id="saved-layout"><option value="">New screen layout</option></select></div>
+          </div>
+          <div class="setup-actions" style="margin-top:12px"><button class="setup-button secondary" id="new-screen" type="button">＋ New screen</button><button class="setup-button secondary" id="import-layout" type="button">Import layout JSON</button><input id="layout-file" type="file" accept="application/json,.json" hidden></div>
+        </section>
+        <section class="setup-card">
+          <h2>Build from raw seat data</h2>
+          <div class="field"><label for="raw-data">BookMyShow structural layout string</label><textarea id="raw-data" placeholder="Paste the raw strData value here (the text before and after the || separator)"></textarea><p class="field-help">This is a local parser. It does not contact BookMyShow. It reads row labels, seat numbers, aisle gaps, and category codes from the pasted structure.</p></div>
+          <div class="setup-actions" style="margin-top:10px"><button class="setup-button secondary" id="parse-raw" type="button">Parse raw layout</button><span class="setup-status" id="raw-status" aria-live="polite"></span></div>
+        </section>
+        <section class="setup-card">
+          <h2>Categories</h2><div class="category-editor" id="categories"></div><div class="setup-actions" style="margin-top:10px"><button class="setup-button secondary" id="add-category" type="button">＋ Add category</button></div>
+        </section>
+        <section class="setup-card">
+          <h2>Rows and seats</h2>
+          <div class="field-grid" style="margin-bottom:12px">
+            <div class="field"><label for="row-from">First row</label><input id="row-from" value="A" maxlength="3"></div>
+            <div class="field"><label for="row-to">Last row</label><input id="row-to" value="J" maxlength="3"></div>
+            <div class="field"><label for="row-seats">Seat pattern</label><input id="row-seats" value="1-20" placeholder="1-20 _ 21-30"></div>
+            <div class="field"><label for="row-category">Category</label><select id="row-category"></select></div>
+          </div>
+          <div class="setup-actions"><button class="setup-button secondary" id="generate-rows" type="button">Add row range</button><button class="setup-button secondary" id="add-row" type="button">＋ Single row</button><button class="setup-button secondary" id="reverse-rows" type="button">Reverse order</button><button class="setup-button danger" id="clear-rows" type="button">Clear rows</button></div>
+          <p class="setup-help">Patterns support ranges and aisles, for example <code>1-10 _ 11-20</code> or <code>1-6 _3 7-14</code>. Use underscores for empty aisle slots.</p>
+          <div class="layout-row-editor" id="rows" style="margin-top:14px"></div>
+        </section>
+        <section class="setup-card">
+          <h2>Seat map preview</h2><div class="mini-metrics"><span id="layout-summary">0 rows · 0 seats</span><span>·</span><span>Order shown is front to back</span></div>
+          <div class="preview-wrap" style="margin-top:12px"><div class="preview-stage"><div class="preview-screen" id="screen-preview">SCREEN</div><div id="seat-preview"></div></div></div>
+        </section>
+        <section class="setup-card">
+          <h2>Keep this layout</h2><p class="setup-help">Layouts are saved only in this browser for now. Export the venue JSON to back it up or use it later when the backend is added.</p>
+          <div class="setup-actions" style="margin-top:12px"><button class="setup-button" id="save-layout" type="button">Save on this device</button><button class="setup-button secondary" id="export-layout" type="button">Download venue JSON</button><button class="setup-button danger" id="delete-layout" type="button">Delete screen</button></div><p class="setup-status" id="layout-status" aria-live="polite"></p>
+        </section>
+      </main>
+      <aside class="setup-aside">
+        <section class="setup-card"><h2>Saved theatre layouts</h2><div class="saved-list" id="venue-list"><div class="empty-note">Layouts you save on this device will be listed here.</div></div></section>
+        <section class="setup-card"><h2>Layout reuse</h2><p class="setup-help">Each layout is keyed by venue code and screen name. Shows can use the same theatre layout to display row choices and preferred seat numbers.</p></section>
+      </aside>
+    </div>
+    <footer class="setup-footer">GOTHAM SEAT WATCH · THEATRE LAYOUT LIBRARY</footer>
+  </div>
+  <script src="layouts.js"></script>
+</body>
+</html>

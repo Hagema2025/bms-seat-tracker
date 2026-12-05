@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>Show Setup · Gotham Seat Watch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+  <div class="setup-shell">
+    <header class="setup-header">
+      <a class="setup-brand" href="index.html"><span class="brand-mark">🦇</span><span><strong>GOTHAM</strong><small>SEAT WATCH · SETUP</small></span></a>
+      <nav class="setup-nav" aria-label="Setup pages"><a href="index.html">Dashboard</a><a class="active" href="shows.html">Shows</a><a href="layouts.html">Theatre layouts</a></nav>
+    </header>
+    <section class="setup-intro"><p class="setup-eyebrow">CONFIGURE YOUR WATCHLIST</p><h1>Add a show to track.</h1><p>Build a configuration that matches the tracker’s <code>shows.json</code> format. For now it stays in this browser until you download or export it.</p></section>
+    <div class="setup-grid">
+      <main class="setup-main">
+        <section class="setup-card">
+          <h2>Show details</h2>
+          <div class="field-grid">
+            <div class="field wide"><label for="bms-url">BookMyShow seat-layout link (optional)</label><input id="bms-url" type="url" placeholder="Paste the show’s seat-layout link to fill codes automatically"></div>
+            <div class="field"><label for="show-name">Show name</label><input id="show-name" maxlength="100" placeholder="Dune 1 60rs"></div>
+            <div class="field"><label for="theatre-name">Theatre name</label><input id="theatre-name" maxlength="120" placeholder="INOX: The Marina Mall, OMR"></div>
+            <div class="field"><label for="venue-code">Venue code</label><input id="venue-code" maxlength="8" placeholder="INTO" autocapitalize="characters"></div>
+            <div class="field"><label for="event-code">Event code</label><input id="event-code" placeholder="ET00122526"></div>
+            <div class="field"><label for="session-id">Show/session ID</label><input id="session-id" inputmode="numeric" placeholder="93857"></div>
+            <div class="field"><label for="show-date">Show date</label><input id="show-date" type="date"></div>
+            <div class="field"><label for="show-time">Start time</label><input id="show-time" type="time"></div>
+            <div class="field"><label for="seat-count">Seats requested</label><input id="seat-count" type="number" min="1" max="10" value="2"></div>
+            <div class="field wide"><label for="layout-choice">Use a theatre layout</label><select id="layout-choice"><option value="">No saved layout — enter preferred rows below</option></select><p class="field-help">Layouts are saved on this device from the Theatre layouts page.</p><button class="setup-button secondary" id="insert-layout-rows" type="button" style="margin-top:8px">Insert rows from layout</button></div>
+            <div class="field wide"><label for="row-preferences">Preferred rows and seat numbers</label><textarea id="row-preferences" placeholder="J: 4, 5, 6&#10;K:"></textarea><p class="field-help">One row per line. An empty list after the colon means any seat in that row. Leave empty to allow any row.</p></div>
+            <div class="field wide"><label class="toggle-row"><input id="require-adjacent" type="checkbox" checked><span>Only alert when the requested seats are adjacent in the same row.</span></label></div>
+          </div>
+          <div class="setup-actions" style="margin-top:16px"><button class="setup-button" id="add-show" type="button">＋ Add show</button><button class="setup-button secondary" id="clear-form" type="button">Clear form</button><span class="setup-status" id="form-status" aria-live="polite"></span></div>
+        </section>
+        <section class="setup-card">
+          <h2>Import or export show configurations</h2>
+          <p class="setup-help">Import your existing <code>shows.json</code> first if you want to keep its entries in the exported file. The other bot owns that source file; this page only prepares a local draft.</p>
+          <div class="setup-actions" style="margin-top:14px"><button class="setup-button secondary" id="import-button" type="button">Import shows.json</button><input id="import-file" type="file" accept="application/json,.json" hidden><button class="setup-button secondary" id="export-button" type="button">Download shows.json</button><button class="setup-button danger" id="clear-drafts" type="button">Clear local drafts</button></div>
+          <p class="setup-status" id="data-status" aria-live="polite"></p>
+        </section>
+      </main>
+      <aside class="setup-aside">
+        <section class="setup-card"><h2>Prepared shows <span id="show-total">0</span></h2><div class="saved-list" id="saved-shows"><div class="empty-note">Add a show above or import your current shows.json.</div></div></section>
+        <section class="setup-card"><h2>What this page saves</h2><p class="setup-help">The exported JSON uses the fields the Python tracker already reads: event and venue codes, session ID, date and time, seat count, adjacency rule, and row preferences.</p><p class="setup-help">A backend can later replace the download step and write the prepared entries into shows.json.</p></section>
+      </aside>
+    </div>
+    <footer class="setup-footer">GOTHAM SEAT WATCH · DRAFTS STAY IN THIS BROWSER UNTIL EXPORTED</footer>
+  </div>
+  <script src="shows.js"></script>
+</body>
+</html>
