@@ -1,1 +1,17 @@
-{}
+{
+    "PVPZ_41457_1504": {
+        "serverfailed": true,
+        "first_failed_time": "01:21:02 AM",
+        "first_failed_full": "2026-12-09 01:21:02 AM",
+        "first_failed_ts": 1796759462.815968,
+        "fail_log": [
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-09 01:21:02 AM",
+                "last": "2026-12-09 01:21:02 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
+    }
+}
