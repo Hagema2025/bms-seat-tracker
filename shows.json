@@ -467,5 +467,31 @@
     "summary_msg_id": 1538,
     "status_msg_id": 1539,
     "category_msg_id": 1540
+  },
+  "20261209013120": {
+    "event_code": "ET00526290",
+    "venue_code": "PVPZ",
+    "theatre": "PVR: Palazzo, The Nexus Vijaya Mall",
+    "session_id": "41469",
+    "date": "20261217",
+    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00526290/PVPZ/41469/20261217",
+    "name": "Sale",
+    "show_time": "7:45 PM",
+    "seat_count": 1,
+    "require_adjacent": true,
+    "pending_rows": [],
+    "row_preferences": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "D": [],
+      "E": [],
+      "F": [],
+      "G": []
+    },
+    "message_thread_id": 1544,
+    "summary_msg_id": 1546,
+    "status_msg_id": 1547,
+    "category_msg_id": 1548
   }
 }
