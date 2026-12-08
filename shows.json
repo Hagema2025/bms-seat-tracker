@@ -519,5 +519,31 @@
     "summary_msg_id": 1554,
     "status_msg_id": 1555,
     "category_msg_id": 1556
+  },
+  "20261209013352": {
+    "event_code": "ET00526290",
+    "venue_code": "PVPZ",
+    "theatre": "PVR: Palazzo, The Nexus Vijaya Mall",
+    "session_id": "41474",
+    "date": "20261218",
+    "url": "https://in.bookmyshow.com/movies/chen/seat-layout/ET00526290/PVPZ/41474/20261218",
+    "name": "Sale",
+    "show_time": "9:40 AM",
+    "seat_count": 1,
+    "require_adjacent": true,
+    "pending_rows": [],
+    "row_preferences": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "D": [],
+      "E": [],
+      "F": [],
+      "G": []
+    },
+    "message_thread_id": 1560,
+    "summary_msg_id": 1562,
+    "status_msg_id": 1563,
+    "category_msg_id": 1564
   }
 }
