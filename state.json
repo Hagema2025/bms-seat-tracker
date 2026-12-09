@@ -1,6 +1,6 @@
 {
     "PVPZ_41457_1504": {
-        "serverfailed": false,
+        "serverfailed": true,
         "outages": [
             {
                 "n": 1,
@@ -4934,7 +4934,19 @@
         "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
         "last_checked_ist": "2026-12-09 10:55:43 AM",
         "known_seats": [],
-        "all_matches": []
+        "all_matches": [],
+        "first_failed_time": "11:01:27 AM",
+        "first_failed_full": "2026-12-09 11:01:27 AM",
+        "first_failed_ts": 1796794287.1484406,
+        "fail_log": [
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-09 11:01:27 AM",
+                "last": "2026-12-09 11:01:27 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     },
     "PVPZ_41458_1512": {
         "open_cats": [
@@ -9777,8 +9789,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -14637,8 +14649,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -19508,8 +19520,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -24354,8 +24366,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -29200,8 +29212,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -29215,7 +29227,7 @@
                 "at": "09 Dec 01:41 AM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 EL (A): Open (bookings seen)\n     52 free \u00b7 390 booked \u00b7 since 09 Dec 01:41 AM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 EL (A): Open (bookings seen)\n     51 free \u00b7 391 booked \u00b7 since 09 Dec 01:41 AM",
         "seat_map": [
             {
                 "row": "A",
@@ -33503,7 +33515,7 @@
                             26
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "9",
@@ -34046,8 +34058,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -38892,8 +38904,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -43752,8 +43764,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -48612,8 +48624,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -53458,8 +53470,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 10:55:43 AM",
-        "last_checked_ist": "2026-12-09 10:55:43 AM",
+        "seat_map_checked_ist": "2026-12-09 11:01:17 AM",
+        "last_checked_ist": "2026-12-09 11:01:17 AM",
         "known_seats": [],
         "all_matches": []
     }
