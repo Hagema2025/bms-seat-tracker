@@ -4898,8 +4898,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -9744,8 +9744,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -14604,8 +14604,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -19475,8 +19475,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -24321,8 +24321,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -29167,8 +29167,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -34013,8 +34013,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -38859,8 +38859,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -38888,7 +38888,7 @@
                 "at": "09 Dec 01:41 AM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 EL (A): Open (bookings seen)\n     48 free \u00b7 394 booked \u00b7 since 09 Dec 01:41 AM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories",
         "seat_map": [
             {
                 "row": "A",
@@ -38903,310 +38903,140 @@
                         "status": "space"
                     },
                     {
-                        "num": "34",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "33",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "32",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 11,
-                        "idxs": [
-                            11
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 12,
-                        "idxs": [
-                            12
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 24,
-                        "idxs": [
-                            24
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 25,
-                        "idxs": [
-                            25
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -39223,94 +39053,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -39321,103 +39101,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -39428,94 +39153,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -39532,94 +39207,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -39630,103 +39255,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -39737,94 +39307,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -39841,94 +39361,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -39939,103 +39409,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -40046,94 +39461,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -40166,58 +39531,28 @@
                         "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -40228,103 +39563,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -40335,58 +39615,28 @@
                         "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 32,
@@ -40435,58 +39685,28 @@
                         "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -40497,103 +39717,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -40604,58 +39769,28 @@
                         "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 32,
@@ -40704,58 +39839,28 @@
                         "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -40766,103 +39871,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -40873,58 +39923,28 @@
                         "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 32,
@@ -41111,94 +40131,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -41209,103 +40179,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -41316,94 +40231,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -41420,94 +40285,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -41518,103 +40333,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -41625,94 +40385,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -41729,94 +40439,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -41827,103 +40487,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -41934,94 +40539,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -42038,94 +40593,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -42136,103 +40641,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -42243,94 +40693,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -42347,94 +40747,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -42445,103 +40795,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -42552,94 +40847,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -42656,94 +40901,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -42754,103 +40949,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -42861,94 +41001,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -42965,94 +41055,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "31",
                         "idx": 1,
-                        "idxs": [
-                            1
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "30",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -43063,103 +41103,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -43170,94 +41155,44 @@
                         "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 35,
-                        "idxs": [
-                            35
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
                         "idx": 36,
@@ -43278,85 +41213,40 @@
                         "status": "space"
                     },
                     {
-                        "num": "29",
                         "idx": 2,
-                        "idxs": [
-                            2
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "28",
                         "idx": 3,
-                        "idxs": [
-                            3
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "27",
                         "idx": 4,
-                        "idxs": [
-                            4
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "26",
                         "idx": 5,
-                        "idxs": [
-                            5
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "25",
                         "idx": 6,
-                        "idxs": [
-                            6
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "24",
                         "idx": 7,
-                        "idxs": [
-                            7
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "23",
                         "idx": 8,
-                        "idxs": [
-                            8
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "22",
                         "idx": 9,
-                        "idxs": [
-                            9
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "21",
                         "idx": 10,
-                        "idxs": [
-                            10
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
                         "idx": 11,
@@ -43367,103 +41257,48 @@
                         "status": "space"
                     },
                     {
-                        "num": "20",
                         "idx": 13,
-                        "idxs": [
-                            13
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "19",
                         "idx": 14,
-                        "idxs": [
-                            14
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "18",
                         "idx": 15,
-                        "idxs": [
-                            15
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "17",
                         "idx": 16,
-                        "idxs": [
-                            16
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "16",
                         "idx": 17,
-                        "idxs": [
-                            17
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "15",
                         "idx": 18,
-                        "idxs": [
-                            18
-                        ],
-                        "category": "A",
-                        "status": "booked"
+                        "status": "space"
                     },
                     {
-                        "num": "14",
                         "idx": 19,
-                        "idxs": [
-                            19
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "13",
                         "idx": 20,
-                        "idxs": [
-                            20
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "12",
                         "idx": 21,
-                        "idxs": [
-                            21
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "11",
                         "idx": 22,
-                        "idxs": [
-                            22
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "10",
                         "idx": 23,
-                        "idxs": [
-                            23
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
                         "idx": 24,
@@ -43474,85 +41309,40 @@
                         "status": "space"
                     },
                     {
-                        "num": "9",
                         "idx": 26,
-                        "idxs": [
-                            26
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "8",
                         "idx": 27,
-                        "idxs": [
-                            27
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "7",
                         "idx": 28,
-                        "idxs": [
-                            28
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "6",
                         "idx": 29,
-                        "idxs": [
-                            29
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "5",
                         "idx": 30,
-                        "idxs": [
-                            30
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "4",
                         "idx": 31,
-                        "idxs": [
-                            31
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "3",
                         "idx": 32,
-                        "idxs": [
-                            32
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "2",
                         "idx": 33,
-                        "idxs": [
-                            33
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
-                        "num": "1",
                         "idx": 34,
-                        "idxs": [
-                            34
-                        ],
-                        "category": "A",
-                        "status": "available"
+                        "status": "space"
                     },
                     {
                         "idx": 35,
@@ -43719,8 +41509,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -48579,8 +46369,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -53425,8 +51215,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-09 09:01:11 AM",
-        "last_checked_ist": "2026-12-09 09:01:11 AM",
+        "seat_map_checked_ist": "2026-12-09 09:05:44 AM",
+        "last_checked_ist": "2026-12-09 09:05:44 AM",
         "known_seats": [],
         "all_matches": []
     }
