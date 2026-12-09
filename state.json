@@ -1,6 +1,6 @@
 {
     "PVPZ_41457_1504": {
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -319,6 +319,18 @@
                 "total_fails": 3,
                 "reasons": [
                     "Empty structural array (Error Code 5) | 2026-12-10 02:31:36 AM -> 2026-12-10 02:41:07 AM | x3"
+                ]
+            },
+            {
+                "n": 30,
+                "start": "2026-12-10 02:51:07 AM",
+                "end": "2026-12-10 03:06:14 AM",
+                "mins": 15.1,
+                "secs": 907,
+                "total_fails": 3,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-10 02:51:07 AM -> 2026-12-10 02:55:58 AM | x2",
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-10 03:02:08 AM -> 2026-12-10 03:02:08 AM | x1"
                 ]
             }
         ],
@@ -5162,28 +5174,10 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:46:00 AM",
-        "last_checked_ist": "2026-12-10 02:46:00 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
-        "all_matches": [],
-        "first_failed_time": "02:51:07 AM",
-        "first_failed_full": "2026-12-10 02:51:07 AM",
-        "first_failed_ts": 1796851267.1889856,
-        "fail_log": [
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-10 02:51:07 AM",
-                "last": "2026-12-10 02:55:58 AM",
-                "count": 2
-            },
-            {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-10 03:02:08 AM",
-                "last": "2026-12-10 03:02:08 AM",
-                "count": 1
-            }
-        ],
-        "fail_total": 3
+        "all_matches": []
     },
     "PVPZ_41458_1512": {
         "open_cats": [
@@ -10026,11 +10020,11 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -10064,20 +10058,19 @@
                 "reasons": [
                     "Empty structural array (Error Code 5) | 2026-12-09 11:46:14 PM -> 2026-12-09 11:56:05 PM | x3"
                 ]
-            }
-        ],
-        "first_failed_time": "03:02:59 AM",
-        "first_failed_full": "2026-12-10 03:02:59 AM",
-        "first_failed_ts": 1796851979.9146366,
-        "fail_log": [
+            },
             {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-10 03:02:59 AM",
-                "last": "2026-12-10 03:02:59 AM",
-                "count": 1
+                "n": 4,
+                "start": "2026-12-10 03:02:59 AM",
+                "end": "2026-12-10 03:06:16 AM",
+                "mins": 3.3,
+                "secs": 196,
+                "total_fails": 1,
+                "reasons": [
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-10 03:02:59 AM -> 2026-12-10 03:02:59 AM | x1"
+                ]
             }
-        ],
-        "fail_total": 1
+        ]
     },
     "PVPZ_41471_1520": {
         "open_cats": [
@@ -14920,11 +14913,11 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -14947,20 +14940,19 @@
                 "reasons": [
                     "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-09 03:03:51 AM -> 2026-12-09 03:03:51 AM | x1"
                 ]
-            }
-        ],
-        "first_failed_time": "03:03:52 AM",
-        "first_failed_full": "2026-12-10 03:03:52 AM",
-        "first_failed_ts": 1796852032.1973827,
-        "fail_log": [
+            },
             {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-10 03:03:52 AM",
-                "last": "2026-12-10 03:03:52 AM",
-                "count": 1
+                "n": 3,
+                "start": "2026-12-10 03:03:52 AM",
+                "end": "2026-12-10 03:06:20 AM",
+                "mins": 2.5,
+                "secs": 147,
+                "total_fails": 1,
+                "reasons": [
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-10 03:03:52 AM -> 2026-12-10 03:03:52 AM | x1"
+                ]
             }
-        ],
-        "fail_total": 1
+        ]
     },
     "PVPZ_41472_1528": {
         "open_cats": [
@@ -19803,8 +19795,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -24649,8 +24641,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -29495,8 +29487,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -34341,8 +34333,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -39187,8 +39179,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -44047,8 +44039,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -48907,8 +48899,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -53753,8 +53745,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-10 02:55:50 AM",
-        "last_checked_ist": "2026-12-10 02:55:50 AM",
+        "seat_map_checked_ist": "2026-12-10 03:05:45 AM",
+        "last_checked_ist": "2026-12-10 03:05:45 AM",
         "known_seats": [],
         "all_matches": []
     }
