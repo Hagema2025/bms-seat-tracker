@@ -5312,9 +5312,15 @@
                 "first": "2026-12-12 02:55:51 AM",
                 "last": "2026-12-12 02:55:51 AM",
                 "count": 1
+            },
+            {
+                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
+                "first": "2026-12-12 03:02:10 AM",
+                "last": "2026-12-12 03:02:10 AM",
+                "count": 1
             }
         ],
-        "fail_total": 1
+        "fail_total": 2
     },
     "PVPZ_41458_1512": {
         "open_cats": [
@@ -10161,7 +10167,7 @@
         "last_checked_ist": "2026-12-12 02:55:44 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": false,
+        "serverfailed": true,
         "outages": [
             {
                 "n": 1,
@@ -10328,7 +10334,19 @@
                     "Empty structural array (Error Code 5) | 2026-12-11 11:26:05 PM -> 2026-12-11 11:36:05 PM | x3"
                 ]
             }
-        ]
+        ],
+        "first_failed_time": "03:03:00 AM",
+        "first_failed_full": "2026-12-12 03:03:00 AM",
+        "first_failed_ts": 1797024780.970493,
+        "fail_log": [
+            {
+                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
+                "first": "2026-12-12 03:03:00 AM",
+                "last": "2026-12-12 03:03:00 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     },
     "PVPZ_41471_1520": {
         "open_cats": [
@@ -15175,7 +15193,7 @@
         "last_checked_ist": "2026-12-12 02:55:44 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": false,
+        "serverfailed": true,
         "outages": [
             {
                 "n": 1,
@@ -15232,7 +15250,19 @@
                     "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-11 03:03:51 AM -> 2026-12-11 03:03:51 AM | x1"
                 ]
             }
-        ]
+        ],
+        "first_failed_time": "03:03:52 AM",
+        "first_failed_full": "2026-12-12 03:03:52 AM",
+        "first_failed_ts": 1797024832.3310874,
+        "fail_log": [
+            {
+                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
+                "first": "2026-12-12 03:03:52 AM",
+                "last": "2026-12-12 03:03:52 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     },
     "PVPZ_41472_1528": {
         "open_cats": [
