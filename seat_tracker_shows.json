@@ -1,26 +1,3 @@
 {
-    "shows": {
-        "20261213164705": {
-            "event_code": "ET00509728",
-            "venue_code": "INTO",
-            "theatre": "INOX: The Marina Mall, OMR",
-            "session_id": "94116",
-            "date": "20261213",
-            "url": "https://in.bookmyshow.com/movies/CHEN/seat-layout/ET00509728/INTO/94116/20261213",
-            "name": "Testing",
-            "show_time": "6:35 PM",
-            "format": "2D",
-            "seat_count": 4,
-            "require_adjacent": true,
-            "pending_rows": [],
-            "row_preferences": {
-                "N": [],
-                "O": []
-            },
-            "message_thread_id": 1661,
-            "summary_msg_id": 1663,
-            "status_msg_id": 1664,
-            "category_msg_id": 1665
-        }
-    }
+    "shows": {}
 }
