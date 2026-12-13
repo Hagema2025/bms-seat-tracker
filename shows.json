@@ -16,5 +16,23 @@
     "summary_msg_id": 1621,
     "status_msg_id": 1622,
     "category_msg_id": 1623
+  },
+  "20261213155846": {
+    "event_code": "ET00509728",
+    "venue_code": "INTO",
+    "theatre": "INOX: The Marina Mall, OMR",
+    "session_id": "94117",
+    "date": "20261213",
+    "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00509728/INTO/94117/20261213",
+    "name": "TEST2",
+    "show_time": "10:00 PM",
+    "format": "2D",
+    "seat_count": 4,
+    "require_adjacent": true,
+    "row_preferences": {},
+    "message_thread_id": 1628,
+    "summary_msg_id": 1630,
+    "status_msg_id": 1631,
+    "category_msg_id": 1632
   }
 }
