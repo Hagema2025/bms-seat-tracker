@@ -14,7 +14,7 @@
                 "at": "13 Dec 04:50 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     86 free \u00b7 371 booked \u00b7 since 13 Dec 04:50 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 60 booked \u00b7 since 13 Dec 04:50 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     88 free \u00b7 369 booked \u00b7 since 13 Dec 04:50 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 60 booked \u00b7 since 13 Dec 04:50 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -3132,7 +3132,7 @@
                             4
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "5",
@@ -3141,7 +3141,7 @@
                             5
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "6",
@@ -4436,7 +4436,7 @@
                             28
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "29",
@@ -4445,7 +4445,7 @@
                             29
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "30",
@@ -4454,7 +4454,7 @@
                             30
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "31",
@@ -4463,7 +4463,7 @@
                             31
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "idx": 32,
@@ -5578,8 +5578,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-13 05:40:51 PM",
-        "last_checked_ist": "2026-12-13 05:40:51 PM",
+        "seat_map_checked_ist": "2026-12-13 05:45:53 PM",
+        "last_checked_ist": "2026-12-13 05:45:53 PM",
         "known_seats": [],
         "all_matches": []
     }
