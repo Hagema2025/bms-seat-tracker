@@ -12,6 +12,7 @@ TG_GROUP_CHAT_ID = os.environ.get("TG_GROUP_CHAT_ID")
 NTFY_URL = os.environ.get("NTFY_URL", "https://ntfy.sh").strip() or "https://ntfy.sh"
 NTFY_ERROR_TOPIC = os.environ.get("NTFY_ERROR_TOPIC", "").strip()
 NTFY_SEAT_TOPIC = os.environ.get("NTFY_SEAT_TOPIC", "").strip()
+NTFY_AUTOLOCK_TOPIC = os.environ.get("NTFY_AUTOLOCK_TOPIC", "").strip()
 
 SPACE_CODE = "0"
 NOT_BOOKABLE_CODES = {"0", "2"}

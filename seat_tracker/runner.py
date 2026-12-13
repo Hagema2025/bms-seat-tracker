@@ -1,13 +1,15 @@
 """Coordinate one polling cycle for all configured shows."""
 import time
 import os
+import json
 import requests
+from html import escape
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from .config import (SHOWS_FILE, TRACKER_SHOWS_FILE, STATE_FILE, TG_BOT_TOKEN, TG_GROUP_CHAT_ID, CINEMA_CHAIN_URLS)
 from .storage import load_json, save_json
 from .checkout import AUTO_CHECKOUT, USER_EMAIL, USER_PHONE, extract_tokens_http, run_auto_checkout
-from .notifications import (send_ntfy_push, send_telegram_alert, edit_telegram_message,
+from .notifications import (send_ntfy_push, send_autolock_ntfy, send_telegram_alert, send_telegram_batch, edit_telegram_message,
                             send_expired_alert_with_button)
 from .reporting import (now_ist_str, record_failure, build_status_card, fmt_dur, FULL_FMT)
 from .seats import (fetch_seat_layout, auto_hidden_cats, build_category_card, category_stats,
@@ -26,14 +28,27 @@ def _show_expired(show, now):
         show_dt = datetime.strptime(
             f"{date_str} {time_str.upper()}", "%Y%m%d %I:%M %p"
         ).replace(tzinfo=ZoneInfo("Asia/Kolkata"))
-        return now >= show_dt + timedelta(minutes=30)
+        return now >= show_dt
     except (TypeError, ValueError):
         return False
 
 def main():
     print(f"🚀 CRON JOB INITIATED: {datetime.now(ZoneInfo('Asia/Kolkata')).strftime('%Y-%m-%d %H:%M:%S')}")
     state = load_json(STATE_FILE, {})
-    source_shows = load_json(SHOWS_FILE, {})
+    source_shows = {}
+    source_config_valid = False
+    try:
+        with open(SHOWS_FILE, "r", encoding="utf-8") as source_file:
+            loaded_source = json.load(source_file)
+        if isinstance(loaded_source, dict):
+            source_shows = loaded_source
+            source_config_valid = True
+        else:
+            print(f"⚠️ {SHOWS_FILE} must contain a JSON object; keeping the current tracker registry unchanged.")
+    except FileNotFoundError:
+        print(f"⚠️ {SHOWS_FILE} is missing; keeping the current tracker registry unchanged.")
+    except (OSError, json.JSONDecodeError) as err:
+        print(f"⚠️ Could not read {SHOWS_FILE}: {err}; keeping the current tracker registry unchanged.")
     ist_now = datetime.now(ZoneInfo("Asia/Kolkata"))
     current_time = time.time()
     state_updated = False
@@ -50,17 +65,44 @@ def main():
 
     # Copy source configuration into the tracker-owned registry. The other
     # bot owns shows.json; this application never writes to that file.
+    # A valid source file is authoritative: delete tracker entries removed
+    # from it, along with their saved seat/outage state. Missing or malformed
+    # source JSON must never be interpreted as an instruction to delete all.
+    if source_config_valid:
+        for uid in list(shows):
+            if uid in source_shows:
+                continue
+            removed_show = shows.pop(uid)
+            removed_state = state.pop(_show_state_key(removed_show), None) if isinstance(removed_show, dict) else None
+            if removed_state is not None:
+                state_updated = True
+            registry_updated = True
+            print(f"🗑️ Source watch '{removed_show.get('name', uid)}' was removed; deleted it from {TRACKER_SHOWS_FILE}.")
+
     for uid, source_show in source_shows.items():
         if not isinstance(source_show, dict):
             continue
         if _show_expired(source_show, ist_now):
             previous = shows.pop(uid, None)
             state_key = _show_state_key(source_show)
-            if state.pop(state_key, None) is not None:
+            expiry_state = state.setdefault(state_key, {})
+            if not expiry_state.get("expired_notified"):
+                scheduled = datetime.strptime(
+                    f"{source_show['date']} {source_show['show_time'].upper()}",
+                    "%Y%m%d %I:%M %p",
+                ).replace(tzinfo=ZoneInfo("Asia/Kolkata"))
+                send_expired_alert_with_button(
+                    source_show.get("name", "Unknown"),
+                    source_show.get("message_thread_id"),
+                    uid,
+                    scheduled.strftime("%d/%m/%Y %I:%M %p"),
+                    ist_now.strftime("%d/%m/%Y %I:%M %p"),
+                )
+                expiry_state["expired_notified"] = True
                 state_updated = True
             if previous is not None:
                 registry_updated = True
-            print(f"⏰ Source show '{source_show.get('name', 'Unknown')}' is past its tracking window; skipped.")
+            print(f"⏰ Showtime passed for '{source_show.get('name', 'Unknown')}'; sent the ended alert and stopped tracking it.")
             continue
         closed_at = source_show.get("closed_at", 0)
         if source_show.get("status") == "closed" and closed_at:
@@ -87,6 +129,7 @@ def main():
         print("Empty tracking directive (shows.json). Concluding execution cycle.")
         return
 
+    telegram_pending = []
     for uid, show in list(shows.items()):
         status = show.get("status")
         closed_at = show.get("closed_at", 0)
@@ -133,7 +176,7 @@ def main():
             try:
                 show_dt = datetime.strptime(f"{date_str} {time_str.upper()}", "%Y%m%d %I:%M %p").replace(tzinfo=ZoneInfo("Asia/Kolkata"))
                 if ist_now >= show_dt: is_show_started = True
-                if ist_now >= show_dt + timedelta(minutes=30):
+                if ist_now >= show_dt:
                     if not state.get(state_key, {}).get("expired_notified"):
                         send_expired_alert_with_button(s_name, thread_id, uid, show_dt.strftime("%d/%m/%Y %I:%M %p"), ist_now.strftime("%d/%m/%Y %I:%M %p"))
                         if state_key not in state: state[state_key] = {}
@@ -142,15 +185,13 @@ def main():
                     # Remove expired shows; the source date/time check prevents
                     # this same show from being imported again.
                     shows.pop(uid, None)
-                    if state.pop(state_key, None) is not None:
-                        state_updated = True
                     registry_updated = True
-                    print(f"   -> ⏰ Runtime elapsed. Show retired from seat tracking.")
+                    print(f"   -> ⏰ Showtime reached. Show retired from seat tracking.")
                     continue
             except Exception as dt_err:
                 print(f"   -> ⚠️ Date parsing anomaly bypass: {dt_err}")
 
-        started_banner = "⚠️ **NOTICE: Presentation Already Commenced!**\n" if is_show_started else ""
+        started_banner = "⚠️ <b>NOTICE: Presentation Already Commenced!</b>\n" if is_show_started else ""
         str_data, error_reason = fetch_seat_layout(s_id, v_code, s_name)
 
         if state_key not in state: state[state_key] = {}
@@ -235,6 +276,31 @@ def main():
         # print("   -> 🏷️ Categories:", str_data.split("||")[0])
         print(f"   -> 🎯 Matches: {current_all_matches}")
 
+        # Notify the autolock worker once, on the first successful seat match.
+        if current_all_matches and not state[state_key].get("autolock_ntfy_sent"):
+            seat_layout_link = show.get("link") or show.get("seat_layout_url")
+            if not seat_layout_link and all((e_code, v_code, s_id, date_str)):
+                region_slug = str(show.get("region_slug", "chen")).strip().lower()
+                seat_layout_link = (
+                    f"https://in.bookmyshow.com/movies/{region_slug}/seat-layout/"
+                    f"{e_code}/{v_code}/{s_id}/{date_str}"
+                )
+            if not seat_layout_link:
+                print("   -> ⚠️ Autolock ntfy skipped: this show has no seat-layout link fields.")
+            else:
+                autolock_payload = {
+                    "link": seat_layout_link,
+                    "format": show.get("format") or show.get("show_format") or "",
+                    "seat_count": show.get("seat_count", 1),
+                    "adjacent": bool(show.get("adjacent", show.get("require_adjacent", False))),
+                    "row_preferences": show.get("row_preferences", {}),
+                }
+                if send_autolock_ntfy(autolock_payload):
+                    state[state_key]["autolock_ntfy_sent"] = True
+                    state[state_key]["autolock_ntfy_sent_ist"] = ist_now.strftime("%Y-%m-%d %I:%M:%S %p")
+                    state_updated = True
+                    print("   -> 🔒 First seat match sent to the autolock ntfy topic.")
+
         # Checkout is opt-in per show and guarded once the flow is about to lock seats.
         if AUTO_CHECKOUT and show.get("autobook") is True and current_raw_lists:
             if os.environ.get("GITHUB_ACTIONS", "").lower() == "true":
@@ -288,32 +354,32 @@ def main():
 
         # ---------------- ALERT CONTENT ----------------
         avail_cnt, total_cnt = count_seats(str_data, excl)
-        seats_line = f"**Seats:** {avail_cnt} bookable in {total_cnt}"
+        seats_line = f"<b>Seats:</b> {avail_cnt} bookable in {total_cnt}"
         total_matches = len(current_all_matches)
         new_n, lost_n = len(new_combinations), len(lost_combinations)
         sep = "➖➖➖➖➖➖➖➖➖➖"
 
         if current_all_matches:
             top_lines = "\n".join(f"• ✅ {m}" for m in current_all_matches[:5])
-            matches_text = f"🎯 **Top Viable Matches ({total_matches}):**\n{top_lines}"
+            matches_text = f"🎯 <b>Top Viable Matches ({total_matches}):</b>\n{top_lines}"
             if total_matches > 5:
                 matches_text += f"\n...and {total_matches - 5} more match{'es' if total_matches - 5 != 1 else ''}"
         else:
-            matches_text = "🚫 **Inventory Exhausted.**"
+            matches_text = "🚫 <b>Inventory Exhausted.</b>"
 
         bms_url = f"https://in.bookmyshow.com/booktickets/{v_code}/{s_id}"
-        bms_link = f"[BMS Application]({bms_url})"
+        bms_link = f'<a href="{escape(bms_url, quote=True)}">BookMyShow</a>'
         chain_url = CINEMA_CHAIN_URLS.get(v_code)
         if chain_url:
             chain_label = 'PVR Terminal' if 'pvr' in str(chain_url).lower() else 'INOX Terminal'
-            action_links = f"🔗 {bms_link}  |  [{chain_label}]({chain_url})"
+            action_links = f'🔗 {bms_link}  |  <a href="{escape(chain_url, quote=True)}">{escape(chain_label)}</a>'
         else:
             action_links = f"🔗 {bms_link}"
         links = f"\n{action_links}" if current_all_matches else ""
         code_note = ""
         if unknown_codes_now:
-            shown = ", ".join(f"`{c if c.isalnum() else '?'}`" for c in unknown_codes_now)
-            code_note = f"\n⚠️ New seat status code appeared: {shown} — considered bookable"
+            shown = ", ".join(f"<code>{escape(c if c.isalnum() else '?')}</code>" for c in unknown_codes_now)
+            code_note = f"\n⚠️ <b>New seat status code:</b> {shown} — considered bookable"
         top_seats = " | ".join(current_all_matches[:3])
 
         # ---------------- SEND ----------------
@@ -322,32 +388,32 @@ def main():
             send_ntfy_push(f"NEW MATCHES: {s_name}",
                            f"{new_n} blocks released. Seats {avail_cnt}/{total_cnt}. Best: {top_seats}",
                            click_url=bms_url)
-            msg = (f"🚨 **NEW MATCHES**\n{started_banner}🎬 **Feature:** {s_name}\n"
+            msg = (f"🚨 <b>NEW MATCHES</b>\n{started_banner}🎬 <b>Feature:</b> {escape(str(s_name))}\n"
                    f"{seats_line}\n"
-                   f"🆕 **Newly Released:** {new_n} blocks\n"
+                   f"🆕 <b>Newly Released:</b> {new_n} blocks\n"
                    f"{sep}\n{matches_text}{links}{code_note}")
-            send_telegram_alert(msg, thread_id)
+            telegram_pending.append((thread_id, msg))
 
         elif new_n and lost_n:
             print(f"   -> 🔄 NEW AND LOST for {s_name}")
             send_ntfy_push(f"NEW AND LOST: {s_name}",
                            f"{new_n} new, {lost_n} taken. Seats {avail_cnt}/{total_cnt}. Best: {top_seats}",
                            click_url=bms_url)
-            msg = (f"🔄 **NEW AND LOST MATCHES**\n{started_banner}🎬 **{s_name}**\n"
+            msg = (f"🔄 <b>NEW AND LOST MATCHES</b>\n{started_banner}🎬 <b>{escape(str(s_name))}</b>\n"
                    f"{seats_line}\n"
-                   f"🆕 **Newly Released:** {new_n} blocks\n"
-                   f"❌ **Secured by Others:** {lost_n} blocks\n"
+                   f"🆕 <b>Newly Released:</b> {new_n} blocks\n"
+                   f"❌ <b>Secured by Others:</b> {lost_n} blocks\n"
                    f"{sep}\n{matches_text}{links}{code_note}")
-            send_telegram_alert(msg, thread_id)
+            telegram_pending.append((thread_id, msg))
 
         elif lost_n:
             print(f"   -> 💔 LOST MATCHES for {s_name}")
             # Telegram only: no phone buzz when there's nothing to grab
-            msg = (f"💔 **LOST MATCHES**\n{started_banner}🎬 **Feature:** {s_name}\n"
+            msg = (f"💔 <b>LOST MATCHES</b>\n{started_banner}🎬 <b>Feature:</b> {escape(str(s_name))}\n"
                    f"{seats_line}\n"
-                   f"❌ **Secured by Others:** {lost_n} blocks\n"
+                   f"❌ <b>Secured by Others:</b> {lost_n} blocks\n"
                    f"{sep}\n{matches_text}{links}{code_note}")
-            send_telegram_alert(msg, thread_id)
+            telegram_pending.append((thread_id, msg))
 
         # Always record the exact time the status was last checked/polled
         state[state_key]["last_checked_ist"] = ist_now.strftime("%Y-%m-%d %I:%M:%S %p")
@@ -355,6 +421,13 @@ def main():
         state[state_key]["all_matches"] = current_all_matches
 
         state_updated = True
+
+    # Combine all seat-change alerts headed to the same forum thread.
+    grouped_alerts = {}
+    for thread_id, message in telegram_pending:
+        grouped_alerts.setdefault(str(thread_id or ""), (thread_id, []))[1].append(message)
+    for thread_id, messages in grouped_alerts.values():
+        send_telegram_batch(messages, thread_id)
 
     if state_updated: save_json(STATE_FILE, state)
     if registry_updated: save_json(TRACKER_SHOWS_FILE, registry)

@@ -233,7 +233,7 @@ def build_seat_map(str_data, exclude_cats=()):
 
 def find_matching_seats(available_by_row, show_reqs):
     seat_count = show_reqs.get("seat_count", 1)
-    req_adj = show_reqs.get("require_adjacent", False)
+    req_adj = show_reqs.get("require_adjacent", show_reqs.get("adjacent", False))
     row_prefs = show_reqs.get("row_preferences", {})
     any_row = len(row_prefs) == 0
 
