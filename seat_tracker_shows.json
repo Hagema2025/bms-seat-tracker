@@ -17,6 +17,33 @@
             "summary_msg_id": 1630,
             "status_msg_id": 1631,
             "category_msg_id": 1632
+        },
+        "20261213160720": {
+            "event_code": "ET00524790",
+            "venue_code": "RAKK",
+            "theatre": "Rakki Cinemas: OMR, Kelambakkam",
+            "session_id": "6477",
+            "date": "20261213",
+            "url": "https://in.bookmyshow.com/movies/CHEN/seat-layout/ET00524790/RAKK/6477/20261213",
+            "name": "TESTINGGG",
+            "show_time": "6:40 PM",
+            "format": "3D",
+            "seat_count": 2,
+            "require_adjacent": true,
+            "pending_rows": [],
+            "row_preferences": {
+                "E": [
+                    "13",
+                    "14",
+                    "15",
+                    "07",
+                    "08"
+                ]
+            },
+            "message_thread_id": 1640,
+            "summary_msg_id": 1642,
+            "status_msg_id": 1643,
+            "category_msg_id": 1644
         }
     }
 }
