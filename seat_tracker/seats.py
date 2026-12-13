@@ -71,7 +71,13 @@ def category_stats(str_data):
 def auto_hidden_cats(str_data, st):
     stats = category_stats(str_data)
     open_cats = set(st.get("open_cats", []))
-    open_cats |= {c for c, v in stats.items() if v["booked"] > 0}
+    # Any reported free or booked inventory confirms that this category is
+    # active. A category with free seats must not be hidden just because it
+    # has no bookings yet.
+    open_cats |= {
+        c for c, v in stats.items()
+        if v["free"] > 0 or v["booked"] > 0
+    }
     st["open_cats"] = sorted(open_cats)
     if not open_cats:
         return set()
@@ -96,11 +102,11 @@ def build_category_card(str_data, excl, st):
     lines = ["🏷️ Categories"]
     for c in sorted(stats):
         if c in excl:
-            s, icon, label = "hidden", "🙈", "Hidden (no bookings yet)"
+            s, icon, label = "hidden", "🙈", "Hidden (no active inventory)"
         elif c in open_cats:
-            s, icon, label = "open", "🔓", "Open (bookings seen)"
+            s, icon, label = "open", "🔓", "Open (inventory seen)"
         else:
-            s, icon, label = "unknown", "❓", "Unknown (no bookings anywhere yet)"
+            s, icon, label = "unknown", "❓", "Unknown (no active inventory seen yet)"
         if since.get(c, {}).get("state") != s:
             since[c] = {"state": s, "at": now}
         v = stats[c]
