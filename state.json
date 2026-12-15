@@ -5672,9 +5672,15 @@
                 "first": "2026-12-16 02:05:52 AM",
                 "last": "2026-12-16 02:55:56 AM",
                 "count": 11
+            },
+            {
+                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
+                "first": "2026-12-16 03:02:10 AM",
+                "last": "2026-12-16 03:02:10 AM",
+                "count": 1
             }
         ],
-        "fail_total": 22
+        "fail_total": 23
     },
     "INTO_93338_1679": {
         "serverfailed": true,
@@ -11335,8 +11341,14 @@
                 "first": "2026-12-16 02:06:00 AM",
                 "last": "2026-12-16 02:56:05 AM",
                 "count": 11
+            },
+            {
+                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
+                "first": "2026-12-16 03:03:01 AM",
+                "last": "2026-12-16 03:03:01 AM",
+                "count": 1
             }
         ],
-        "fail_total": 65
+        "fail_total": 66
     }
 }
