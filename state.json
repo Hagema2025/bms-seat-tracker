@@ -1,6 +1,6 @@
 {
     "INTO_93339_1671": {
-        "serverfailed": false,
+        "serverfailed": true,
         "outages": [
             {
                 "n": 1,
@@ -5606,7 +5606,19 @@
         "seat_map_checked_ist": "2026-12-15 10:35:53 PM",
         "last_checked_ist": "2026-12-15 10:35:53 PM",
         "known_seats": [],
-        "all_matches": []
+        "all_matches": [],
+        "first_failed_time": "10:41:09 PM",
+        "first_failed_full": "2026-12-15 10:41:09 PM",
+        "first_failed_ts": 1797354669.8144355,
+        "fail_log": [
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-15 10:41:09 PM",
+                "last": "2026-12-15 10:41:09 PM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     },
     "INTO_93338_1679": {
         "serverfailed": true,
@@ -11253,10 +11265,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-15 09:36:03 PM",
-                "last": "2026-12-15 10:36:04 PM",
-                "count": 13
+                "last": "2026-12-15 10:41:18 PM",
+                "count": 14
             }
         ],
-        "fail_total": 13
+        "fail_total": 14
     }
 }
