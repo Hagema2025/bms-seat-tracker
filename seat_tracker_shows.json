@@ -21,6 +21,28 @@
             "summary_msg_id": 1673,
             "status_msg_id": 1674,
             "category_msg_id": 1675
+        },
+        "20261215090624": {
+            "event_code": "ET00491771",
+            "venue_code": "INTO",
+            "theatre": "INOX: The Marina Mall, OMR",
+            "session_id": "93338",
+            "date": "20261216",
+            "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00491771/INTO/93338/20261216",
+            "name": "Dune 3 60rs",
+            "show_time": "7:25 PM",
+            "format": "2D",
+            "seat_count": 2,
+            "require_adjacent": true,
+            "pending_rows": [],
+            "row_preferences": {
+                "N": [],
+                "O": []
+            },
+            "message_thread_id": 1679,
+            "summary_msg_id": 1681,
+            "status_msg_id": 1682,
+            "category_msg_id": 1683
         }
     }
 }
