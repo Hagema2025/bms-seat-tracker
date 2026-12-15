@@ -1,1 +1,17 @@
-{}
+{
+    "INTO_93339_1671": {
+        "serverfailed": true,
+        "first_failed_time": "09:05:58 AM",
+        "first_failed_full": "2026-12-15 09:05:58 AM",
+        "first_failed_ts": 1797305758.8747766,
+        "fail_log": [
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-15 09:05:58 AM",
+                "last": "2026-12-15 09:05:58 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
+    }
+}
