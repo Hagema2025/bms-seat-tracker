@@ -1,6 +1,6 @@
 {
     "INTO_93339_1671": {
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -55,6 +55,17 @@
                 "total_fails": 1,
                 "reasons": [
                     "Empty structural array (Error Code 5) | 2026-12-16 12:05:58 AM -> 2026-12-16 12:05:58 AM | x1"
+                ]
+            },
+            {
+                "n": 6,
+                "start": "2026-12-16 12:16:15 AM",
+                "end": "2026-12-16 01:01:31 AM",
+                "mins": 45.3,
+                "secs": 2715,
+                "total_fails": 9,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-16 12:16:15 AM -> 2026-12-16 12:55:53 AM | x9"
                 ]
             }
         ],
@@ -2836,7 +2847,7 @@
                             7
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "8",
@@ -3562,7 +3573,7 @@
                             3
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "4",
@@ -5636,22 +5647,10 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 12:10:57 AM",
-        "last_checked_ist": "2026-12-16 12:10:57 AM",
+        "seat_map_checked_ist": "2026-12-16 01:01:27 AM",
+        "last_checked_ist": "2026-12-16 01:01:27 AM",
         "known_seats": [],
-        "all_matches": [],
-        "first_failed_time": "12:16:15 AM",
-        "first_failed_full": "2026-12-16 12:16:15 AM",
-        "first_failed_ts": 1797360375.5875947,
-        "fail_log": [
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-16 12:16:15 AM",
-                "last": "2026-12-16 12:55:53 AM",
-                "count": 9
-            }
-        ],
-        "fail_total": 9
+        "all_matches": []
     },
     "INTO_93338_1679": {
         "serverfailed": true,
@@ -11298,10 +11297,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-15 09:36:03 PM",
-                "last": "2026-12-16 12:56:01 AM",
-                "count": 41
+                "last": "2026-12-16 01:01:39 AM",
+                "count": 42
             }
         ],
-        "fail_total": 41
+        "fail_total": 42
     }
 }
