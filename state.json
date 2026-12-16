@@ -179,7 +179,7 @@
                 "at": "15 Dec 08:05 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     8 free \u00b7 449 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 60 booked \u00b7 since 15 Dec 08:05 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     3 free \u00b7 454 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 60 booked \u00b7 since 15 Dec 08:05 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -627,7 +627,7 @@
                             6
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "7",
@@ -645,7 +645,7 @@
                             8
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "9",
@@ -1246,7 +1246,7 @@
                             38
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "39",
@@ -1255,7 +1255,7 @@
                             39
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "40",
@@ -1662,7 +1662,7 @@
                             4
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "5",
@@ -1948,7 +1948,7 @@
                             38
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "39",
@@ -2281,7 +2281,7 @@
                             36
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "37",
@@ -2317,7 +2317,7 @@
                             40
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "idx": 41,
@@ -2623,7 +2623,7 @@
                             35
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "36",
@@ -5743,13 +5743,13 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 02:21:01 PM",
-        "last_checked_ist": "2026-12-16 02:21:01 PM",
+        "seat_map_checked_ist": "2026-12-16 02:25:51 PM",
+        "last_checked_ist": "2026-12-16 02:25:51 PM",
         "known_seats": [],
         "all_matches": []
     },
     "INTO_93338_1679": {
-        "serverfailed": false,
+        "serverfailed": true,
         "outages": [
             {
                 "n": 1,
@@ -11400,6 +11400,18 @@
         "seat_map_checked_ist": "2026-12-16 02:21:01 PM",
         "last_checked_ist": "2026-12-16 02:21:01 PM",
         "known_seats": [],
-        "all_matches": []
+        "all_matches": [],
+        "first_failed_time": "02:26:01 PM",
+        "first_failed_full": "2026-12-16 02:26:01 PM",
+        "first_failed_ts": 1797411361.8601162,
+        "fail_log": [
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-16 02:26:01 PM",
+                "last": "2026-12-16 02:26:01 PM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     }
 }
