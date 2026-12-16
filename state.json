@@ -212,7 +212,7 @@
                 "at": "15 Dec 08:05 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     5 free \u00b7 452 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 60 booked \u00b7 since 15 Dec 08:05 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     7 free \u00b7 450 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 60 booked \u00b7 since 15 Dec 08:05 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -660,7 +660,7 @@
                             6
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "7",
@@ -2585,7 +2585,7 @@
                             26
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "27",
@@ -5776,8 +5776,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 06:35:57 PM",
-        "last_checked_ist": "2026-12-16 06:35:57 PM",
+        "seat_map_checked_ist": "2026-12-16 06:41:01 PM",
+        "last_checked_ist": "2026-12-16 06:41:01 PM",
         "known_seats": [],
         "all_matches": []
     },
@@ -5976,7 +5976,7 @@
                 "at": "15 Dec 01:31 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     9 free \u00b7 448 booked \u00b7 since 15 Dec 01:31 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     23 free \u00b7 37 booked \u00b7 since 15 Dec 01:31 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     11 free \u00b7 446 booked \u00b7 since 15 Dec 01:31 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     24 free \u00b7 36 booked \u00b7 since 15 Dec 01:31 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -6486,7 +6486,7 @@
                             14
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "15",
@@ -7656,7 +7656,7 @@
                             27
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "28",
@@ -7665,7 +7665,7 @@
                             28
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "29",
@@ -7683,7 +7683,7 @@
                             30
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "31",
@@ -8043,7 +8043,7 @@
                             31
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "idx": 32,
@@ -8268,7 +8268,7 @@
                             17
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "18",
@@ -11118,7 +11118,7 @@
                             30
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "31",
@@ -11257,7 +11257,7 @@
                             7
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "8",
@@ -11337,7 +11337,7 @@
                             17
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "18",
@@ -11540,35 +11540,35 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 06:35:57 PM",
-        "last_checked_ist": "2026-12-16 06:35:57 PM",
+        "seat_map_checked_ist": "2026-12-16 06:41:01 PM",
+        "last_checked_ist": "2026-12-16 06:41:01 PM",
         "known_seats": [
-            "N-4",
-            "O-31",
-            "N-40",
-            "O-17",
-            "O-9",
+            "O-7",
+            "O-37",
+            "O-13",
+            "O-30",
+            "N-38",
+            "N-6",
+            "N-39",
+            "N-5",
             "O-10",
-            "N-36",
+            "O-31",
+            "O-14",
+            "O-9",
+            "O-8",
             "O-35",
+            "N-36",
+            "O-29",
+            "O-16",
+            "N-30",
             "O-34",
             "O-15",
-            "O-29",
+            "N-40",
+            "N-4",
             "O-36",
-            "N-38",
-            "N-39",
-            "O-16",
-            "O-37",
-            "O-8",
-            "O-13",
-            "N-5",
-            "O-26",
-            "N-6",
-            "O-14",
-            "O-30"
+            "O-26"
         ],
         "all_matches": [
-            "Row O: 16, 17",
             "Row O: 15, 16",
             "Row O: 29, 30",
             "Row O: 14, 15",
@@ -11579,6 +11579,7 @@
             "Row O: 35, 36",
             "Row O: 8, 9",
             "Row O: 36, 37",
+            "Row O: 7, 8",
             "Row N: 38, 39",
             "Row N: 5, 6",
             "Row N: 39, 40",
