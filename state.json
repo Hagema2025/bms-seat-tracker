@@ -212,7 +212,7 @@
                 "at": "15 Dec 08:05 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     0 free \u00b7 457 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     8 free \u00b7 52 booked \u00b7 since 15 Dec 08:05 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     2 free \u00b7 455 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     9 free \u00b7 51 booked \u00b7 since 15 Dec 08:05 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -301,7 +301,7 @@
                             9
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "10",
@@ -1981,7 +1981,7 @@
                             38
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "39",
@@ -5434,7 +5434,7 @@
                             40
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "idx": 41,
@@ -5776,17 +5776,18 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 09:40:59 PM",
-        "last_checked_ist": "2026-12-16 09:40:59 PM",
+        "seat_map_checked_ist": "2026-12-16 09:46:06 PM",
+        "last_checked_ist": "2026-12-16 09:46:06 PM",
         "known_seats": [
-            "O-9",
-            "O-31",
-            "O-7",
-            "O-8",
-            "O-10",
             "O-36",
+            "O-8",
+            "O-9",
             "O-30",
-            "O-37"
+            "O-37",
+            "O-7",
+            "O-10",
+            "O-31",
+            "N-40"
         ],
         "all_matches": [
             "Row O: 30, 31",
