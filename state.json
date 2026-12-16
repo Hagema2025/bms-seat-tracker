@@ -5792,7 +5792,8 @@
             "Row O: 36, 37"
         ],
         "autolock_ntfy_sent": true,
-        "autolock_ntfy_sent_ist": "2026-12-16 07:25:50 PM"
+        "autolock_ntfy_sent_ist": "2026-12-16 07:25:50 PM",
+        "expired_notified": true
     },
     "INTO_93338_1679": {
         "serverfailed": false,
