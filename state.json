@@ -212,7 +212,7 @@
                 "at": "15 Dec 08:05 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     5 free \u00b7 452 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     6 free \u00b7 54 booked \u00b7 since 15 Dec 08:05 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     1 free \u00b7 456 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     7 free \u00b7 53 booked \u00b7 since 15 Dec 08:05 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -490,7 +490,7 @@
                             30
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "31",
@@ -499,7 +499,7 @@
                             31
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "32",
@@ -508,7 +508,7 @@
                             32
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "33",
@@ -517,7 +517,7 @@
                             33
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "34",
@@ -4723,7 +4723,7 @@
                             39
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "40",
@@ -4994,7 +4994,7 @@
                             29
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "30",
@@ -5537,7 +5537,7 @@
                             13
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "14",
@@ -5645,7 +5645,7 @@
                             25
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "26",
@@ -5699,7 +5699,7 @@
                             31
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "idx": 32,
@@ -5734,7 +5734,7 @@
                             36
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "37",
@@ -5743,7 +5743,7 @@
                             37
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "idx": 38,
@@ -5776,19 +5776,21 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 10:16:04 PM",
-        "last_checked_ist": "2026-12-16 10:16:04 PM",
+        "seat_map_checked_ist": "2026-12-16 10:21:00 PM",
+        "last_checked_ist": "2026-12-16 10:21:00 PM",
         "known_seats": [
-            "O-10",
             "O-9",
-            "O-30",
-            "O-31",
+            "O-37",
             "O-35",
-            "O-13"
+            "O-25",
+            "O-36",
+            "O-10",
+            "O-30"
         ],
         "all_matches": [
-            "Row O: 30, 31",
-            "Row O: 9, 10"
+            "Row O: 9, 10",
+            "Row O: 35, 36",
+            "Row O: 36, 37"
         ],
         "autolock_ntfy_sent": true,
         "autolock_ntfy_sent_ist": "2026-12-16 07:25:50 PM"
