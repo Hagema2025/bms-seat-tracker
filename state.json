@@ -1,6 +1,6 @@
 {
     "INTO_93339_1671": {
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -85,6 +85,17 @@
                     "Empty structural array (Error Code 5) | 2026-12-16 07:11:16 AM -> 2026-12-16 07:11:16 AM | x1",
                     "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-16 07:16:48 AM -> 2026-12-16 07:16:48 AM | x1",
                     "Empty structural array (Error Code 5) | 2026-12-16 07:21:03 AM -> 2026-12-16 07:46:08 AM | x6"
+                ]
+            },
+            {
+                "n": 8,
+                "start": "2026-12-16 07:55:49 AM",
+                "end": "2026-12-16 08:10:54 AM",
+                "mins": 15.1,
+                "secs": 904,
+                "total_fails": 3,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-16 07:55:49 AM -> 2026-12-16 08:05:52 AM | x3"
                 ]
             }
         ],
@@ -5666,22 +5677,10 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 07:50:56 AM",
-        "last_checked_ist": "2026-12-16 07:50:56 AM",
+        "seat_map_checked_ist": "2026-12-16 08:10:51 AM",
+        "last_checked_ist": "2026-12-16 08:10:51 AM",
         "known_seats": [],
-        "all_matches": [],
-        "first_failed_time": "07:55:49 AM",
-        "first_failed_full": "2026-12-16 07:55:49 AM",
-        "first_failed_ts": 1797387949.3671963,
-        "fail_log": [
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-16 07:55:49 AM",
-                "last": "2026-12-16 08:05:52 AM",
-                "count": 3
-            }
-        ],
-        "fail_total": 3
+        "all_matches": []
     },
     "INTO_93338_1679": {
         "serverfailed": true,
@@ -11364,10 +11363,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-16 07:21:10 AM",
-                "last": "2026-12-16 08:06:00 AM",
-                "count": 10
+                "last": "2026-12-16 08:11:02 AM",
+                "count": 11
             }
         ],
-        "fail_total": 127
+        "fail_total": 128
     }
 }
