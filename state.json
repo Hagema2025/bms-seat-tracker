@@ -212,7 +212,7 @@
                 "at": "15 Dec 08:05 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     0 free \u00b7 457 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     14 free \u00b7 46 booked \u00b7 since 15 Dec 08:05 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     0 free \u00b7 457 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     13 free \u00b7 47 booked \u00b7 since 15 Dec 08:05 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -5434,7 +5434,7 @@
                             40
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "idx": 41,
@@ -5776,23 +5776,22 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 09:25:53 PM",
-        "last_checked_ist": "2026-12-16 09:25:53 PM",
+        "seat_map_checked_ist": "2026-12-16 09:31:36 PM",
+        "last_checked_ist": "2026-12-16 09:31:36 PM",
         "known_seats": [
-            "O-31",
-            "O-8",
-            "O-10",
             "O-35",
-            "O-25",
-            "O-36",
-            "O-13",
-            "O-7",
-            "O-37",
-            "O-34",
             "O-14",
+            "O-37",
+            "O-10",
+            "O-34",
+            "O-8",
+            "O-7",
+            "O-25",
+            "O-31",
+            "O-13",
+            "O-30",
             "O-9",
-            "N-40",
-            "O-30"
+            "O-36"
         ],
         "all_matches": [
             "Row O: 30, 31",
