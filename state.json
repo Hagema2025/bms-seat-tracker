@@ -5776,15 +5776,15 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 10:39:02 PM",
-        "last_checked_ist": "2026-12-16 10:39:02 PM",
+        "seat_map_checked_ist": "2026-12-16 10:40:58 PM",
+        "last_checked_ist": "2026-12-16 10:40:58 PM",
         "known_seats": [
+            "O-37",
             "O-14",
-            "O-13",
-            "O-9",
             "O-36",
+            "O-13",
             "O-10",
-            "O-37"
+            "O-9"
         ],
         "all_matches": [
             "Row O: 13, 14",
