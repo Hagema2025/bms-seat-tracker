@@ -179,7 +179,7 @@
                 "at": "15 Dec 08:05 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     3 free \u00b7 454 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 60 booked \u00b7 since 15 Dec 08:05 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     1 free \u00b7 456 booked \u00b7 since 15 Dec 08:05 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 60 booked \u00b7 since 15 Dec 08:05 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -1264,7 +1264,7 @@
                             40
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "idx": 41,
@@ -1662,7 +1662,7 @@
                             4
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "5",
@@ -5743,8 +5743,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 02:25:51 PM",
-        "last_checked_ist": "2026-12-16 02:25:51 PM",
+        "seat_map_checked_ist": "2026-12-16 02:31:51 PM",
+        "last_checked_ist": "2026-12-16 02:31:51 PM",
         "known_seats": [],
         "all_matches": []
     },
@@ -11408,10 +11408,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-16 02:26:01 PM",
-                "last": "2026-12-16 02:26:01 PM",
-                "count": 1
+                "last": "2026-12-16 02:32:02 PM",
+                "count": 2
             }
         ],
-        "fail_total": 1
+        "fail_total": 2
     }
 }
