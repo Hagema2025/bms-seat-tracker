@@ -1,6 +1,6 @@
 {
     "INTO_93339_1671": {
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -96,6 +96,17 @@
                 "total_fails": 3,
                 "reasons": [
                     "Empty structural array (Error Code 5) | 2026-12-16 07:55:49 AM -> 2026-12-16 08:05:52 AM | x3"
+                ]
+            },
+            {
+                "n": 9,
+                "start": "2026-12-16 08:16:12 AM",
+                "end": "2026-12-16 08:35:54 AM",
+                "mins": 19.7,
+                "secs": 1181,
+                "total_fails": 4,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-16 08:16:12 AM -> 2026-12-16 08:31:39 AM | x4"
                 ]
             }
         ],
@@ -5677,22 +5688,10 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 08:10:51 AM",
-        "last_checked_ist": "2026-12-16 08:10:51 AM",
+        "seat_map_checked_ist": "2026-12-16 08:35:49 AM",
+        "last_checked_ist": "2026-12-16 08:35:49 AM",
         "known_seats": [],
-        "all_matches": [],
-        "first_failed_time": "08:16:12 AM",
-        "first_failed_full": "2026-12-16 08:16:12 AM",
-        "first_failed_ts": 1797389172.9531817,
-        "fail_log": [
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-16 08:16:12 AM",
-                "last": "2026-12-16 08:31:39 AM",
-                "count": 4
-            }
-        ],
-        "fail_total": 4
+        "all_matches": []
     },
     "INTO_93338_1679": {
         "serverfailed": true,
@@ -11375,10 +11374,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-16 07:21:10 AM",
-                "last": "2026-12-16 08:31:47 AM",
-                "count": 15
+                "last": "2026-12-16 08:36:01 AM",
+                "count": 16
             }
         ],
-        "fail_total": 132
+        "fail_total": 133
     }
 }
