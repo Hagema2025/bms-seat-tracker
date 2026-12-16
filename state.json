@@ -5699,8 +5699,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 09:01:20 AM",
-        "last_checked_ist": "2026-12-16 09:01:20 AM",
+        "seat_map_checked_ist": "2026-12-16 09:05:48 AM",
+        "last_checked_ist": "2026-12-16 09:05:48 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -11385,10 +11385,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-16 07:21:10 AM",
-                "last": "2026-12-16 09:01:32 AM",
-                "count": 21
+                "last": "2026-12-16 09:05:58 AM",
+                "count": 22
             }
         ],
-        "fail_total": 138
+        "fail_total": 139
     }
 }
