@@ -1,6 +1,6 @@
 {
     "INTO_93339_1671": {
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -66,6 +66,25 @@
                 "total_fails": 9,
                 "reasons": [
                     "Empty structural array (Error Code 5) | 2026-12-16 12:16:15 AM -> 2026-12-16 12:55:53 AM | x9"
+                ]
+            },
+            {
+                "n": 7,
+                "start": "2026-12-16 01:11:12 AM",
+                "end": "2026-12-16 07:50:58 AM",
+                "mins": 399.8,
+                "secs": 23986,
+                "total_fails": 80,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-16 01:11:12 AM -> 2026-12-16 01:55:55 AM | x10",
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-16 02:01:41 AM -> 2026-12-16 02:01:41 AM | x1",
+                    "Empty structural array (Error Code 5) | 2026-12-16 02:05:52 AM -> 2026-12-16 02:55:56 AM | x11",
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-16 03:02:10 AM -> 2026-12-16 03:06:41 AM | x2",
+                    "Empty structural array (Error Code 5) | 2026-12-16 03:11:07 AM -> 2026-12-16 07:01:20 AM | x47",
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-16 07:06:20 AM -> 2026-12-16 07:06:20 AM | x1",
+                    "Empty structural array (Error Code 5) | 2026-12-16 07:11:16 AM -> 2026-12-16 07:11:16 AM | x1",
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-16 07:16:48 AM -> 2026-12-16 07:16:48 AM | x1",
+                    "Empty structural array (Error Code 5) | 2026-12-16 07:21:03 AM -> 2026-12-16 07:46:08 AM | x6"
                 ]
             }
         ],
@@ -3573,7 +3592,7 @@
                             3
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "4",
@@ -3966,7 +3985,7 @@
                             6
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "7",
@@ -5647,70 +5666,10 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-16 01:05:43 AM",
-        "last_checked_ist": "2026-12-16 01:05:43 AM",
+        "seat_map_checked_ist": "2026-12-16 07:50:56 AM",
+        "last_checked_ist": "2026-12-16 07:50:56 AM",
         "known_seats": [],
-        "all_matches": [],
-        "first_failed_time": "01:11:12 AM",
-        "first_failed_full": "2026-12-16 01:11:12 AM",
-        "first_failed_ts": 1797363672.5853217,
-        "fail_log": [
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-16 01:11:12 AM",
-                "last": "2026-12-16 01:55:55 AM",
-                "count": 10
-            },
-            {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-16 02:01:41 AM",
-                "last": "2026-12-16 02:01:41 AM",
-                "count": 1
-            },
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-16 02:05:52 AM",
-                "last": "2026-12-16 02:55:56 AM",
-                "count": 11
-            },
-            {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-16 03:02:10 AM",
-                "last": "2026-12-16 03:06:41 AM",
-                "count": 2
-            },
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-16 03:11:07 AM",
-                "last": "2026-12-16 07:01:20 AM",
-                "count": 47
-            },
-            {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-16 07:06:20 AM",
-                "last": "2026-12-16 07:06:20 AM",
-                "count": 1
-            },
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-16 07:11:16 AM",
-                "last": "2026-12-16 07:11:16 AM",
-                "count": 1
-            },
-            {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-16 07:16:48 AM",
-                "last": "2026-12-16 07:16:48 AM",
-                "count": 1
-            },
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-16 07:21:03 AM",
-                "last": "2026-12-16 07:46:08 AM",
-                "count": 6
-            }
-        ],
-        "fail_total": 80
+        "all_matches": []
     },
     "INTO_93338_1679": {
         "serverfailed": true,
@@ -11393,10 +11352,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-16 07:21:10 AM",
-                "last": "2026-12-16 07:46:17 AM",
-                "count": 6
+                "last": "2026-12-16 07:51:06 AM",
+                "count": 7
             }
         ],
-        "fail_total": 123
+        "fail_total": 124
     }
 }
