@@ -1807,6 +1807,7 @@
                 "count": 22
             }
         ],
-        "fail_total": 24
+        "fail_total": 24,
+        "expired_notified": true
     }
 }
