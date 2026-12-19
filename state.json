@@ -1793,8 +1793,14 @@
                 "first": "2026-12-19 08:01:27 PM",
                 "last": "2026-12-19 08:01:27 PM",
                 "count": 1
+            },
+            {
+                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
+                "first": "2026-12-19 08:06:44 PM",
+                "last": "2026-12-19 08:06:44 PM",
+                "count": 1
             }
         ],
-        "fail_total": 1
+        "fail_total": 2
     }
 }
