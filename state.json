@@ -1799,8 +1799,14 @@
                 "first": "2026-12-19 08:06:44 PM",
                 "last": "2026-12-19 08:06:44 PM",
                 "count": 1
+            },
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-19 08:11:09 PM",
+                "last": "2026-12-19 08:11:09 PM",
+                "count": 1
             }
         ],
-        "fail_total": 2
+        "fail_total": 3
     }
 }
