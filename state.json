@@ -1803,10 +1803,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-19 08:11:09 PM",
-                "last": "2026-12-19 08:16:10 PM",
-                "count": 2
+                "last": "2026-12-19 08:21:07 PM",
+                "count": 3
             }
         ],
-        "fail_total": 4
+        "fail_total": 5
     }
 }
