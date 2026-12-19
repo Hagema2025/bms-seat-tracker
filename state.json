@@ -1766,22 +1766,23 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-19 07:20:58 PM",
-        "last_checked_ist": "2026-12-19 07:20:58 PM",
+        "seat_map_checked_ist": "2026-12-19 07:31:34 PM",
+        "last_checked_ist": "2026-12-19 07:31:34 PM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": true,
-        "first_failed_time": "07:25:59 PM",
-        "first_failed_full": "2026-12-19 07:25:59 PM",
-        "first_failed_ts": 1797688559.70105,
-        "fail_log": [
+        "serverfailed": false,
+        "outages": [
             {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-19 07:25:59 PM",
-                "last": "2026-12-19 07:25:59 PM",
-                "count": 1
+                "n": 1,
+                "start": "2026-12-19 07:25:59 PM",
+                "end": "2026-12-19 07:31:37 PM",
+                "mins": 5.6,
+                "secs": 337,
+                "total_fails": 1,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-19 07:25:59 PM -> 2026-12-19 07:25:59 PM | x1"
+                ]
             }
-        ],
-        "fail_total": 1
+        ]
     }
 }
