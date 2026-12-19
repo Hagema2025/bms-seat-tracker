@@ -1,29 +1,3 @@
 {
-    "shows": {
-        "20261219184436": {
-            "name": "Love bite 60rs",
-            "url": "https://in.bookmyshow.com/movies/chen/seat-layout/ET00526464/INTO/94437/20261219",
-            "venue_code": "INTO",
-            "theatre": "INOX: The Marina Mall, OMR",
-            "session_id": "94437",
-            "date": "20261219",
-            "event_code": "ET00526464",
-            "show_time": "10:00 PM",
-            "format": "2D",
-            "seat_count": 1,
-            "require_adjacent": true,
-            "row_preferences": {
-                "J": [
-                    "1",
-                    "2",
-                    "3"
-                ],
-                "K": []
-            },
-            "message_thread_id": 1730,
-            "summary_msg_id": 1731,
-            "status_msg_id": 1732,
-            "category_msg_id": 1733
-        }
-    }
+    "shows": {}
 }
