@@ -1766,8 +1766,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-24 12:46:05 AM",
-        "last_checked_ist": "2026-12-24 12:46:05 AM",
+        "seat_map_checked_ist": "2026-12-24 12:51:03 AM",
+        "last_checked_ist": "2026-12-24 12:51:03 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -1786,7 +1786,7 @@
                 "at": "23 Dec 07:35 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     72 free \u00b7 65 booked \u00b7 since 23 Dec 07:35 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 16 booked \u00b7 since 23 Dec 07:35 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     70 free \u00b7 67 booked \u00b7 since 23 Dec 07:35 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 16 booked \u00b7 since 23 Dec 07:35 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -2559,7 +2559,7 @@
                             5
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "6",
@@ -2568,7 +2568,7 @@
                             6
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "7",
@@ -3538,8 +3538,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-24 12:46:05 AM",
-        "last_checked_ist": "2026-12-24 12:46:05 AM",
+        "seat_map_checked_ist": "2026-12-24 12:51:03 AM",
+        "last_checked_ist": "2026-12-24 12:51:03 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -5310,8 +5310,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-24 12:46:05 AM",
-        "last_checked_ist": "2026-12-24 12:46:05 AM",
+        "seat_map_checked_ist": "2026-12-24 12:51:03 AM",
+        "last_checked_ist": "2026-12-24 12:51:03 AM",
         "known_seats": [],
         "all_matches": []
     }
