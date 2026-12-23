@@ -1778,11 +1778,11 @@
             {
                 "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
                 "first": "2026-12-24 03:02:14 AM",
-                "last": "2026-12-24 03:06:40 AM",
-                "count": 2
+                "last": "2026-12-24 03:12:01 AM",
+                "count": 3
             }
         ],
-        "fail_total": 2
+        "fail_total": 3
     },
     "INTO_94714_1751": {
         "open_cats": [
@@ -3551,23 +3551,24 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-24 02:55:52 AM",
-        "last_checked_ist": "2026-12-24 02:55:52 AM",
+        "seat_map_checked_ist": "2026-12-24 03:11:10 AM",
+        "last_checked_ist": "2026-12-24 03:11:10 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": true,
-        "first_failed_time": "03:03:05 AM",
-        "first_failed_full": "2026-12-24 03:03:05 AM",
-        "first_failed_ts": 1798061585.4791367,
-        "fail_log": [
+        "serverfailed": false,
+        "outages": [
             {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-24 03:03:05 AM",
-                "last": "2026-12-24 03:07:30 AM",
-                "count": 2
+                "n": 1,
+                "start": "2026-12-24 03:03:05 AM",
+                "end": "2026-12-24 03:12:04 AM",
+                "mins": 9.0,
+                "secs": 539,
+                "total_fails": 2,
+                "reasons": [
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-24 03:03:05 AM -> 2026-12-24 03:07:30 AM | x2"
+                ]
             }
-        ],
-        "fail_total": 2
+        ]
     },
     "INTO_94740_1759": {
         "open_cats": [
@@ -5336,22 +5337,23 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-24 02:55:52 AM",
-        "last_checked_ist": "2026-12-24 02:55:52 AM",
+        "seat_map_checked_ist": "2026-12-24 03:11:10 AM",
+        "last_checked_ist": "2026-12-24 03:11:10 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": true,
-        "first_failed_time": "03:03:57 AM",
-        "first_failed_full": "2026-12-24 03:03:57 AM",
-        "first_failed_ts": 1798061637.5645561,
-        "fail_log": [
+        "serverfailed": false,
+        "outages": [
             {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-24 03:03:57 AM",
-                "last": "2026-12-24 03:08:21 AM",
-                "count": 2
+                "n": 1,
+                "start": "2026-12-24 03:03:57 AM",
+                "end": "2026-12-24 03:12:07 AM",
+                "mins": 8.2,
+                "secs": 490,
+                "total_fails": 2,
+                "reasons": [
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-24 03:03:57 AM -> 2026-12-24 03:08:21 AM | x2"
+                ]
             }
-        ],
-        "fail_total": 2
+        ]
     }
 }
