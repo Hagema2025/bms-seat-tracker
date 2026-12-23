@@ -14,7 +14,7 @@
                 "at": "23 Dec 05:41 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     33 free \u00b7 104 booked \u00b7 since 23 Dec 05:41 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     6 free \u00b7 10 booked \u00b7 since 23 Dec 05:41 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     33 free \u00b7 104 booked \u00b7 since 23 Dec 05:41 PM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     4 free \u00b7 12 booked \u00b7 since 23 Dec 05:41 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -1725,7 +1725,7 @@
                             14
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "13",
@@ -1734,7 +1734,7 @@
                             15
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "14",
@@ -1766,8 +1766,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-23 06:05:53 PM",
-        "last_checked_ist": "2026-12-23 06:05:53 PM",
+        "seat_map_checked_ist": "2026-12-23 06:11:02 PM",
+        "last_checked_ist": "2026-12-23 06:11:02 PM",
         "known_seats": [],
         "all_matches": []
     }
