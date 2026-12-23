@@ -46,5 +46,29 @@
     "summary_msg_id": 1753,
     "status_msg_id": 1754,
     "category_msg_id": 1755
+  },
+  "20261223193519": {
+    "name": "Irandu Vanam",
+    "url": "https://in.bookmyshow.com/movies/CHEN/seat-layout/ET00518849/INTO/94740/20261226",
+    "venue_code": "INTO",
+    "theatre": "INOX: The Marina Mall, OMR",
+    "session_id": "94740",
+    "date": "20261226",
+    "event_code": "ET00518849",
+    "show_time": "12:20 PM",
+    "format": "2D",
+    "seat_count": 1,
+    "require_adjacent": true,
+    "row_preferences": {
+      "J": [
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "message_thread_id": 1759,
+    "summary_msg_id": 1761,
+    "status_msg_id": 1762,
+    "category_msg_id": 1763
   }
 }
