@@ -1766,23 +1766,24 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-24 02:55:52 AM",
-        "last_checked_ist": "2026-12-24 02:55:52 AM",
+        "seat_map_checked_ist": "2026-12-24 03:16:16 AM",
+        "last_checked_ist": "2026-12-24 03:16:16 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": true,
-        "first_failed_time": "03:02:14 AM",
-        "first_failed_full": "2026-12-24 03:02:14 AM",
-        "first_failed_ts": 1798061534.107903,
-        "fail_log": [
+        "serverfailed": false,
+        "outages": [
             {
-                "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
-                "first": "2026-12-24 03:02:14 AM",
-                "last": "2026-12-24 03:12:01 AM",
-                "count": 3
+                "n": 1,
+                "start": "2026-12-24 03:02:14 AM",
+                "end": "2026-12-24 03:16:19 AM",
+                "mins": 14.1,
+                "secs": 845,
+                "total_fails": 3,
+                "reasons": [
+                    "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-24 03:02:14 AM -> 2026-12-24 03:12:01 AM | x3"
+                ]
             }
-        ],
-        "fail_total": 3
+        ]
     },
     "INTO_94714_1751": {
         "open_cats": [
@@ -3551,8 +3552,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-24 03:11:10 AM",
-        "last_checked_ist": "2026-12-24 03:11:10 AM",
+        "seat_map_checked_ist": "2026-12-24 03:16:16 AM",
+        "last_checked_ist": "2026-12-24 03:16:16 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
@@ -5337,8 +5338,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-24 03:11:10 AM",
-        "last_checked_ist": "2026-12-24 03:11:10 AM",
+        "seat_map_checked_ist": "2026-12-24 03:16:16 AM",
+        "last_checked_ist": "2026-12-24 03:16:16 AM",
         "known_seats": [],
         "all_matches": [],
         "serverfailed": false,
