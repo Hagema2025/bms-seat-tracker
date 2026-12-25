@@ -14,7 +14,7 @@
                 "at": "26 Dec 12:50 AM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     11 free \u00b7 291 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 26 Dec 12:50 AM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     10 free \u00b7 292 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 26 Dec 12:50 AM",
         "seat_map": [
             {
                 "row": "A",
@@ -3172,7 +3172,7 @@
                             6
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "8",
@@ -3657,8 +3657,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-26 02:25:45 AM",
-        "last_checked_ist": "2026-12-26 02:25:45 AM",
+        "seat_map_checked_ist": "2026-12-26 02:31:28 AM",
+        "last_checked_ist": "2026-12-26 02:31:28 AM",
         "known_seats": [],
         "all_matches": []
     }
