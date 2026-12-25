@@ -14,7 +14,7 @@
                 "at": "25 Dec 02:41 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     16 free \u00b7 286 booked \u00b7 since 25 Dec 02:41 PM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 25 Dec 02:41 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     12 free \u00b7 290 booked \u00b7 since 25 Dec 02:41 PM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 25 Dec 02:41 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -3235,7 +3235,7 @@
                             13
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "15",
@@ -3244,7 +3244,7 @@
                             14
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "16",
@@ -3253,7 +3253,7 @@
                             15
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "17",
@@ -3262,7 +3262,7 @@
                             16
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "idx": 17,
@@ -3657,22 +3657,23 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-26 12:25:45 AM",
-        "last_checked_ist": "2026-12-26 12:25:45 AM",
+        "seat_map_checked_ist": "2026-12-26 12:35:48 AM",
+        "last_checked_ist": "2026-12-26 12:35:48 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": true,
-        "first_failed_time": "12:31:36 AM",
-        "first_failed_full": "2026-12-26 12:31:36 AM",
-        "first_failed_ts": 1798225296.1996927,
-        "fail_log": [
+        "serverfailed": false,
+        "outages": [
             {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-26 12:31:36 AM",
-                "last": "2026-12-26 12:31:36 AM",
-                "count": 1
+                "n": 1,
+                "start": "2026-12-26 12:31:36 AM",
+                "end": "2026-12-26 12:35:51 AM",
+                "mins": 4.2,
+                "secs": 254,
+                "total_fails": 1,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-26 12:31:36 AM -> 2026-12-26 12:31:36 AM | x1"
+                ]
             }
-        ],
-        "fail_total": 1
+        ]
     }
 }
