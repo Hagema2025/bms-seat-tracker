@@ -3660,6 +3660,19 @@
         "seat_map_checked_ist": "2026-12-26 12:25:45 AM",
         "last_checked_ist": "2026-12-26 12:25:45 AM",
         "known_seats": [],
-        "all_matches": []
+        "all_matches": [],
+        "serverfailed": true,
+        "first_failed_time": "12:31:36 AM",
+        "first_failed_full": "2026-12-26 12:31:36 AM",
+        "first_failed_ts": 1798225296.1996927,
+        "fail_log": [
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-26 12:31:36 AM",
+                "last": "2026-12-26 12:31:36 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     }
 }
