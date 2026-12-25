@@ -14,7 +14,7 @@
                 "at": "25 Dec 02:41 PM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     245 free \u00b7 57 booked \u00b7 since 25 Dec 02:41 PM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 25 Dec 02:41 PM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     235 free \u00b7 67 booked \u00b7 since 25 Dec 02:41 PM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 25 Dec 02:41 PM",
         "seat_map": [
             {
                 "row": "A",
@@ -780,7 +780,7 @@
                             4
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "2",
@@ -789,7 +789,7 @@
                             5
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "3",
@@ -798,7 +798,7 @@
                             6
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "4",
@@ -852,7 +852,7 @@
                             12
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "10",
@@ -861,7 +861,7 @@
                             13
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "11",
@@ -870,7 +870,7 @@
                             14
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "12",
@@ -879,7 +879,7 @@
                             15
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "13",
@@ -1220,7 +1220,7 @@
                             10
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "12",
@@ -1229,7 +1229,7 @@
                             11
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "13",
@@ -1238,7 +1238,7 @@
                             12
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "14",
@@ -3657,8 +3657,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-25 02:41:10 PM",
-        "last_checked_ist": "2026-12-25 02:41:10 PM",
+        "seat_map_checked_ist": "2026-12-25 02:45:56 PM",
+        "last_checked_ist": "2026-12-25 02:45:56 PM",
         "known_seats": [],
         "all_matches": []
     }
