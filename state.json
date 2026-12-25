@@ -432,7 +432,7 @@
                             6
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "4",
@@ -2851,7 +2851,7 @@
                             11
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "13",
@@ -3657,8 +3657,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-25 06:50:56 PM",
-        "last_checked_ist": "2026-12-25 06:50:56 PM",
+        "seat_map_checked_ist": "2026-12-25 06:55:46 PM",
+        "last_checked_ist": "2026-12-25 06:55:46 PM",
         "known_seats": [],
         "all_matches": []
     }
