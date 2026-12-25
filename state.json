@@ -14,7 +14,7 @@
                 "at": "26 Dec 12:50 AM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     10 free \u00b7 292 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 26 Dec 12:50 AM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     11 free \u00b7 291 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 26 Dec 12:50 AM",
         "seat_map": [
             {
                 "row": "A",
@@ -3235,7 +3235,7 @@
                             13
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "15",
@@ -3657,8 +3657,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-26 03:01:29 AM",
-        "last_checked_ist": "2026-12-26 03:01:29 AM",
+        "seat_map_checked_ist": "2026-12-26 03:05:43 AM",
+        "last_checked_ist": "2026-12-26 03:05:43 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -5441,10 +5441,10 @@
             {
                 "reason": "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill",
                 "first": "2026-12-26 03:02:22 AM",
-                "last": "2026-12-26 03:02:22 AM",
-                "count": 1
+                "last": "2026-12-26 03:07:05 AM",
+                "count": 2
             }
         ],
-        "fail_total": 1
+        "fail_total": 2
     }
 }
