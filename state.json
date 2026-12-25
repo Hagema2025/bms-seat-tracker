@@ -14,7 +14,7 @@
                 "at": "26 Dec 12:50 AM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     10 free \u00b7 292 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 26 Dec 12:50 AM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     11 free \u00b7 291 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     0 free \u00b7 34 booked \u00b7 since 26 Dec 12:50 AM",
         "seat_map": [
             {
                 "row": "A",
@@ -3172,7 +3172,7 @@
                             6
                         ],
                         "category": "A",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "8",
@@ -3657,8 +3657,1780 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-26 02:31:28 AM",
-        "last_checked_ist": "2026-12-26 02:31:28 AM",
+        "seat_map_checked_ist": "2026-12-26 02:35:51 AM",
+        "last_checked_ist": "2026-12-26 02:35:51 AM",
+        "known_seats": [],
+        "all_matches": []
+    },
+    "INTO_94751_1783": {
+        "open_cats": [
+            "A",
+            "B"
+        ],
+        "cat_since": {
+            "A": {
+                "state": "open",
+                "at": "26 Dec 02:35 AM"
+            },
+            "B": {
+                "state": "open",
+                "at": "26 Dec 02:35 AM"
+            }
+        },
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 CL (A): Open (inventory seen)\n     2 free \u00b7 135 booked \u00b7 since 26 Dec 02:35 AM\n\ud83d\udd13 EX (B): Open (inventory seen)\n     0 free \u00b7 16 booked \u00b7 since 26 Dec 02:35 AM",
+        "seat_map": [
+            {
+                "row": "A",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 1,
+                        "status": "space"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 13,
+                        "status": "space"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "14",
+                        "idx": 16,
+                        "idxs": [
+                            16
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "15",
+                        "idx": 17,
+                        "idxs": [
+                            17
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "16",
+                        "idx": 18,
+                        "idxs": [
+                            18
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    }
+                ]
+            },
+            {
+                "row": "",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 1,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 2,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 3,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 4,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 5,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 6,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 7,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 8,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 9,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 10,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 13,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 14,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 15,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 16,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 17,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 18,
+                        "status": "space"
+                    }
+                ]
+            },
+            {
+                "row": "B",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "14",
+                        "idx": 16,
+                        "idxs": [
+                            16
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "15",
+                        "idx": 17,
+                        "idxs": [
+                            17
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "16",
+                        "idx": 18,
+                        "idxs": [
+                            18
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    }
+                ]
+            },
+            {
+                "row": "C",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "14",
+                        "idx": 16,
+                        "idxs": [
+                            16
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "15",
+                        "idx": 17,
+                        "idxs": [
+                            17
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "16",
+                        "idx": 18,
+                        "idxs": [
+                            18
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    }
+                ]
+            },
+            {
+                "row": "D",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "14",
+                        "idx": 16,
+                        "idxs": [
+                            16
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "15",
+                        "idx": 17,
+                        "idxs": [
+                            17
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "16",
+                        "idx": 18,
+                        "idxs": [
+                            18
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    }
+                ]
+            },
+            {
+                "row": "E",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 16,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 17,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 18,
+                        "status": "space"
+                    }
+                ]
+            },
+            {
+                "row": "F",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 16,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 17,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 18,
+                        "status": "space"
+                    }
+                ]
+            },
+            {
+                "row": "G",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 16,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 17,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 18,
+                        "status": "space"
+                    }
+                ]
+            },
+            {
+                "row": "H",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 16,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 17,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 18,
+                        "status": "space"
+                    }
+                ]
+            },
+            {
+                "row": "I",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "available"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 16,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 17,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 18,
+                        "status": "space"
+                    }
+                ]
+            },
+            {
+                "row": "J",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "A",
+                        "status": "available"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "A",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 16,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 17,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 18,
+                        "status": "space"
+                    }
+                ]
+            },
+            {
+                "row": "K",
+                "width": 19,
+                "seats": [
+                    {
+                        "idx": 0,
+                        "status": "space"
+                    },
+                    {
+                        "num": "1",
+                        "idx": 1,
+                        "idxs": [
+                            1
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "2",
+                        "idx": 2,
+                        "idxs": [
+                            2
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "3",
+                        "idx": 3,
+                        "idxs": [
+                            3
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "4",
+                        "idx": 4,
+                        "idxs": [
+                            4
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "5",
+                        "idx": 5,
+                        "idxs": [
+                            5
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "6",
+                        "idx": 6,
+                        "idxs": [
+                            6
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "7",
+                        "idx": 7,
+                        "idxs": [
+                            7
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "8",
+                        "idx": 8,
+                        "idxs": [
+                            8
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "9",
+                        "idx": 9,
+                        "idxs": [
+                            9
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "10",
+                        "idx": 10,
+                        "idxs": [
+                            10
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 11,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 12,
+                        "status": "space"
+                    },
+                    {
+                        "num": "11",
+                        "idx": 13,
+                        "idxs": [
+                            13
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "12",
+                        "idx": 14,
+                        "idxs": [
+                            14
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "num": "13",
+                        "idx": 15,
+                        "idxs": [
+                            15
+                        ],
+                        "category": "B",
+                        "status": "booked"
+                    },
+                    {
+                        "idx": 16,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 17,
+                        "status": "space"
+                    },
+                    {
+                        "idx": 18,
+                        "status": "space"
+                    }
+                ]
+            }
+        ],
+        "seat_map_checked_ist": "2026-12-26 02:35:51 AM",
+        "last_checked_ist": "2026-12-26 02:35:51 AM",
         "known_seats": [],
         "all_matches": []
     }
