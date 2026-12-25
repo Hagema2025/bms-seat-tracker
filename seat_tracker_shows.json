@@ -1,3 +1,51 @@
 {
-    "shows": {}
+    "shows": {
+        "20261225143532": {
+            "name": "Irandu Vanam 60rs",
+            "url": "https://in.bookmyshow.com/movies/chennai/seat-layout/ET00518849/ACON/49562/20261226",
+            "venue_code": "ACON",
+            "theatre": "AGS Cinemas OMR: Navlur",
+            "session_id": "49562",
+            "date": "20261226",
+            "event_code": "ET00518849",
+            "show_time": "4:55 PM",
+            "format": "2D",
+            "seat_count": 2,
+            "require_adjacent": true,
+            "row_preferences": {
+                "T": [
+                    "6",
+                    "7",
+                    "8",
+                    "9",
+                    "10",
+                    "11",
+                    "12",
+                    "13",
+                    "14",
+                    "15",
+                    "16",
+                    "17"
+                ],
+                "U": [
+                    "6",
+                    "7",
+                    "8",
+                    "9",
+                    "10",
+                    "11",
+                    "12",
+                    "13",
+                    "14",
+                    "15",
+                    "16",
+                    "17"
+                ]
+            },
+            "message_thread_id": 1767,
+            "summary_msg_id": 1769,
+            "status_msg_id": 1770,
+            "category_msg_id": 1771
+        }
+    }
 }
