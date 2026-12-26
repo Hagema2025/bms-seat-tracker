@@ -3657,8 +3657,8 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-26 09:25:51 AM",
-        "last_checked_ist": "2026-12-26 09:25:51 AM",
+        "seat_map_checked_ist": "2026-12-26 09:31:36 AM",
+        "last_checked_ist": "2026-12-26 09:31:36 AM",
         "known_seats": [],
         "all_matches": []
     },
@@ -5429,11 +5429,11 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-26 09:10:54 AM",
-        "last_checked_ist": "2026-12-26 09:10:54 AM",
+        "seat_map_checked_ist": "2026-12-26 09:31:36 AM",
+        "last_checked_ist": "2026-12-26 09:31:36 AM",
         "known_seats": [],
         "all_matches": [],
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -5445,19 +5445,18 @@
                 "reasons": [
                     "Socket Exception: Failed to perform, curl: (28) Operation timed out after N mill | 2026-12-26 03:02:22 AM -> 2026-12-26 03:07:05 AM | x2"
                 ]
-            }
-        ],
-        "first_failed_time": "09:16:09 AM",
-        "first_failed_full": "2026-12-26 09:16:09 AM",
-        "first_failed_ts": 1798256769.6682777,
-        "fail_log": [
+            },
             {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-26 09:16:09 AM",
-                "last": "2026-12-26 09:26:02 AM",
-                "count": 3
+                "n": 2,
+                "start": "2026-12-26 09:16:09 AM",
+                "end": "2026-12-26 09:31:41 AM",
+                "mins": 15.5,
+                "secs": 931,
+                "total_fails": 3,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-26 09:16:09 AM -> 2026-12-26 09:26:02 AM | x3"
+                ]
             }
-        ],
-        "fail_total": 3
+        ]
     }
 }
