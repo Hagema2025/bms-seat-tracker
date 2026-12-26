@@ -3712,7 +3712,8 @@
                 "count": 68
             }
         ],
-        "fail_total": 68
+        "fail_total": 68,
+        "expired_notified": true
     },
     "INTO_94751_1783": {
         "open_cats": [
