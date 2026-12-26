@@ -14,7 +14,7 @@
                 "at": "26 Dec 12:50 AM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     1 free \u00b7 301 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     5 free \u00b7 29 booked \u00b7 since 26 Dec 12:50 AM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     0 free \u00b7 302 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     1 free \u00b7 33 booked \u00b7 since 26 Dec 12:50 AM",
         "seat_map": [
             {
                 "row": "A",
@@ -200,7 +200,7 @@
                             22
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     }
                 ]
             },
@@ -3382,7 +3382,7 @@
                             9
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "11",
@@ -3445,7 +3445,7 @@
                             16
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "idx": 17,
@@ -3511,7 +3511,7 @@
                             3
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "5",
@@ -3601,7 +3601,7 @@
                             13
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "15",
@@ -3619,7 +3619,7 @@
                             15
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "17",
@@ -3628,7 +3628,7 @@
                             16
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "idx": 17,
@@ -3657,17 +3657,13 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-26 11:01:17 AM",
-        "last_checked_ist": "2026-12-26 11:01:17 AM",
+        "seat_map_checked_ist": "2026-12-26 11:10:54 AM",
+        "last_checked_ist": "2026-12-26 11:10:54 AM",
         "known_seats": [
-            "U-17",
-            "T-10",
-            "U-16",
-            "T-17",
-            "U-4"
+            "U-14"
         ],
         "all_matches": [],
-        "serverfailed": true,
+        "serverfailed": false,
         "outages": [
             {
                 "n": 1,
@@ -3690,22 +3686,21 @@
                 "reasons": [
                     "Empty structural array (Error Code 5) | 2026-12-26 09:55:53 AM -> 2026-12-26 10:35:56 AM | x9"
                 ]
+            },
+            {
+                "n": 3,
+                "start": "2026-12-26 11:05:53 AM",
+                "end": "2026-12-26 11:10:58 AM",
+                "mins": 5.1,
+                "secs": 304,
+                "total_fails": 1,
+                "reasons": [
+                    "Empty structural array (Error Code 5) | 2026-12-26 11:05:53 AM -> 2026-12-26 11:05:53 AM | x1"
+                ]
             }
         ],
         "autolock_ntfy_sent": true,
-        "autolock_ntfy_sent_ist": "2026-12-26 10:41:11 AM",
-        "first_failed_time": "11:05:53 AM",
-        "first_failed_full": "2026-12-26 11:05:53 AM",
-        "first_failed_ts": 1798263353.9963017,
-        "fail_log": [
-            {
-                "reason": "Empty structural array (Error Code 5)",
-                "first": "2026-12-26 11:05:53 AM",
-                "last": "2026-12-26 11:05:53 AM",
-                "count": 1
-            }
-        ],
-        "fail_total": 1
+        "autolock_ntfy_sent_ist": "2026-12-26 10:41:11 AM"
     },
     "INTO_94751_1783": {
         "open_cats": [
@@ -5521,10 +5516,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-26 10:01:50 AM",
-                "last": "2026-12-26 11:06:02 AM",
-                "count": 14
+                "last": "2026-12-26 11:11:06 AM",
+                "count": 15
             }
         ],
-        "fail_total": 14
+        "fail_total": 15
     }
 }
