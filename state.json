@@ -3667,7 +3667,7 @@
             "U-4"
         ],
         "all_matches": [],
-        "serverfailed": false,
+        "serverfailed": true,
         "outages": [
             {
                 "n": 1,
@@ -3693,7 +3693,19 @@
             }
         ],
         "autolock_ntfy_sent": true,
-        "autolock_ntfy_sent_ist": "2026-12-26 10:41:11 AM"
+        "autolock_ntfy_sent_ist": "2026-12-26 10:41:11 AM",
+        "first_failed_time": "11:05:53 AM",
+        "first_failed_full": "2026-12-26 11:05:53 AM",
+        "first_failed_ts": 1798263353.9963017,
+        "fail_log": [
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-26 11:05:53 AM",
+                "last": "2026-12-26 11:05:53 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     },
     "INTO_94751_1783": {
         "open_cats": [
@@ -5509,10 +5521,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-26 10:01:50 AM",
-                "last": "2026-12-26 11:01:28 AM",
-                "count": 13
+                "last": "2026-12-26 11:06:02 AM",
+                "count": 14
             }
         ],
-        "fail_total": 13
+        "fail_total": 14
     }
 }
