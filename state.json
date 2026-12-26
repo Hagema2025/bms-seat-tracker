@@ -14,7 +14,7 @@
                 "at": "26 Dec 12:50 AM"
             }
         },
-        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     3 free \u00b7 299 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     3 free \u00b7 31 booked \u00b7 since 26 Dec 12:50 AM",
+        "cat_text": "\ud83c\udff7\ufe0f Categories\n\ud83d\udd13 DIAMOND (A): Open (inventory seen)\n     1 free \u00b7 301 booked \u00b7 since 26 Dec 12:50 AM\n\ud83d\udd13 PEARL (B): Open (inventory seen)\n     5 free \u00b7 29 booked \u00b7 since 26 Dec 12:50 AM",
         "seat_map": [
             {
                 "row": "A",
@@ -101,7 +101,7 @@
                             11
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "8",
@@ -276,7 +276,7 @@
                             9
                         ],
                         "category": "A",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "7",
@@ -3382,7 +3382,7 @@
                             9
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "11",
@@ -3418,7 +3418,7 @@
                             13
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "15",
@@ -3427,7 +3427,7 @@
                             14
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "16",
@@ -3445,7 +3445,7 @@
                             16
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "idx": 17,
@@ -3511,7 +3511,7 @@
                             3
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "5",
@@ -3601,7 +3601,7 @@
                             13
                         ],
                         "category": "B",
-                        "status": "available"
+                        "status": "booked"
                     },
                     {
                         "num": "15",
@@ -3619,7 +3619,7 @@
                             15
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "num": "17",
@@ -3628,7 +3628,7 @@
                             16
                         ],
                         "category": "B",
-                        "status": "booked"
+                        "status": "available"
                     },
                     {
                         "idx": 17,
@@ -3657,12 +3657,14 @@
                 ]
             }
         ],
-        "seat_map_checked_ist": "2026-12-26 10:55:49 AM",
-        "last_checked_ist": "2026-12-26 10:55:49 AM",
+        "seat_map_checked_ist": "2026-12-26 11:01:17 AM",
+        "last_checked_ist": "2026-12-26 11:01:17 AM",
         "known_seats": [
-            "T-14",
-            "T-15",
-            "U-14"
+            "U-17",
+            "T-10",
+            "U-16",
+            "T-17",
+            "U-4"
         ],
         "all_matches": [],
         "serverfailed": false,
@@ -5507,10 +5509,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-26 10:01:50 AM",
-                "last": "2026-12-26 10:56:00 AM",
-                "count": 12
+                "last": "2026-12-26 11:01:28 AM",
+                "count": 13
             }
         ],
-        "fail_total": 12
+        "fail_total": 13
     }
 }
