@@ -3708,11 +3708,11 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-26 11:16:14 AM",
-                "last": "2026-12-26 01:01:23 PM",
-                "count": 22
+                "last": "2026-12-26 01:05:56 PM",
+                "count": 23
             }
         ],
-        "fail_total": 22
+        "fail_total": 23
     },
     "INTO_94751_1783": {
         "open_cats": [
@@ -5528,10 +5528,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-26 10:01:50 AM",
-                "last": "2026-12-26 01:01:30 PM",
-                "count": 37
+                "last": "2026-12-26 01:06:04 PM",
+                "count": 38
             }
         ],
-        "fail_total": 37
+        "fail_total": 38
     }
 }
