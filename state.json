@@ -3663,7 +3663,7 @@
             "U-14"
         ],
         "all_matches": [],
-        "serverfailed": false,
+        "serverfailed": true,
         "outages": [
             {
                 "n": 1,
@@ -3700,7 +3700,19 @@
             }
         ],
         "autolock_ntfy_sent": true,
-        "autolock_ntfy_sent_ist": "2026-12-26 10:41:11 AM"
+        "autolock_ntfy_sent_ist": "2026-12-26 10:41:11 AM",
+        "first_failed_time": "11:16:14 AM",
+        "first_failed_full": "2026-12-26 11:16:14 AM",
+        "first_failed_ts": 1798263974.8321261,
+        "fail_log": [
+            {
+                "reason": "Empty structural array (Error Code 5)",
+                "first": "2026-12-26 11:16:14 AM",
+                "last": "2026-12-26 11:16:14 AM",
+                "count": 1
+            }
+        ],
+        "fail_total": 1
     },
     "INTO_94751_1783": {
         "open_cats": [
@@ -5516,10 +5528,10 @@
             {
                 "reason": "Empty structural array (Error Code 5)",
                 "first": "2026-12-26 10:01:50 AM",
-                "last": "2026-12-26 11:11:06 AM",
-                "count": 15
+                "last": "2026-12-26 11:16:28 AM",
+                "count": 16
             }
         ],
-        "fail_total": 15
+        "fail_total": 16
     }
 }
